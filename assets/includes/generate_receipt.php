@@ -56,6 +56,9 @@ try {
     $paidStmt->execute([$bookingId]);
     $paidRow = $paidStmt->fetch(PDO::FETCH_ASSOC);
     $totalPaidSoFar = (float)($paidRow['total_paid'] ?? 0);
+    $onlineStmt = $conn->prepare("SELECT COALESCE(SUM(amount), 0) FROM payhere_payments WHERE booking_id = ? AND status = 'paid'");
+    $onlineStmt->execute([$bookingId]);
+    $totalPaidSoFar += (float)$onlineStmt->fetchColumn();
 
     $balanceAmount = $updatedTotalPrice - $totalPaidSoFar;
 

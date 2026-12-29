@@ -333,12 +333,10 @@
                                         <input type="text" id="slot-number" readonly>
                                     </div>
 
-                                   <div class="form-group">
+                                   <div class="vehicle-fields-column"><div class="form-group">
                                         <label>Vehicle Number <span class="text-danger">*</span></label>
                                         <input type="text" id="vehicle_number" placeholder="Enter Vehicle Number" required>
-                                    </div>
-
-                                    <div class="form-group">
+                                    </div><div class="form-group">
                                         <label>Vehicle Type <span class="text-danger">*</span></label>
                                         <select class="form-select" id="vehicle-type" required>
                                             <option value="">Select vehicle</option>
@@ -346,7 +344,7 @@
                                             <option value="van">Van</option>
                                             <option value="bus">Bus</option>
                                         </select>
-                                    </div>
+                                    </div></div>
 
                                     <div class="form-group">
                                         <label>Flight Number <span class="text-danger">*</span></label>
@@ -420,6 +418,14 @@
                                         <p id="promo-shuttle-note" class="small mb-1">**To receive free shuttle with an eligible promo code, select Shuttle One Way or Shuttle Two Way above. If no shuttle is selected, free shuttle is not included in your booking.</p>
                                         <p id="promo-savings" role="status" aria-live="polite" class="small mb-1"></p>
                                     </div>
+                                    <div class="form-group mt-2">
+                                        <label for="payment-choice">Payment option</label>
+                                        <select class="form-select" id="payment-choice" name="paymentChoice" required>
+                                            <option value="pay_at_arrival">Pay at arrival</option>
+                                            <option value="pay_now">Pay now</option>
+                                        </select>
+                                        <p class="small text-danger" style="font-size:12px;line-height:1.4">Pay now opens secure PayHere checkout in a new tab after your booking is saved.</p>
+                                    </div>
                                     <div class="price-summary mt-2">
                                         <p>
                                             <strong>Total Days:</strong>
@@ -441,6 +447,14 @@
                                             <li>If the end time is extended, up to <b>2 hours</b> will be <b>waived off</b>, extensions between <b>2 and 8 hours</b> will incur a <b>50%</b> charge, and extensions <b>beyond 8 hours</b> will be <b>charged as a full day</b>.</li>
                                         </ul>
                                     </div>
+                                    <div id="pay-now-terms" style="grid-column:1 / -1;margin:0" hidden>
+    <strong>Terms and conditions (sample)</strong>
+    <ul style="margin:4px 0 0;padding-left:18px">
+        <li>Refund policy: Cancellations made at least 24 hours before arrival are eligible for a refund, processed within 5–7 working days.</li>
+        <li>Late cancellations and no-shows are non-refundable.</li>
+        <li>Booking date changes are subject to availability. Additional charges may apply if the parking duration increases.</li>
+    </ul>
+</div>
                                     <button type="submit" id="submit-booking-btn">Reserve Now</button>
                                     <!-- <div class="booking-notes mt-3">
                                         <p><strong>Important Notice:</strong></p>
@@ -728,6 +742,7 @@
         });
     </script>
 
+<script src="assets/js/booking-payhere.js"></script>
 <script src="assets/js/booking-promotions.js"></script>
 <script>
 document.addEventListener(\'DOMContentLoaded\', () => {
@@ -902,6 +917,7 @@ else {
         const passportFile = document.getElementById(\'passport_copy_image_url\').files[0];
 
         const payload = {
+            paymentChoice: document.getElementById(\'payment-choice\').value,
             slot: slotInput.value,
             vehicleType: document.getElementById(\'vehicle-type\').value,
             hometown: document.getElementById(\'hometown\').value,
@@ -946,6 +962,13 @@ else {
 
         console.log(\'===================================\');
 
+        const checkoutWindow = payload.paymentChoice === \'pay_now\' ? window.AirportPayHereCheckout.open() : null;
+        if (payload.paymentChoice === \'pay_now\' && !checkoutWindow) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = \'Reserve Now\';
+            Swal.fire({icon: \'info\', title: \'Allow a new tab\', text: \'Please allow pop-ups for this site, then click Reserve Now again. Your booking has not been saved yet.\'});
+            return;
+        }
         fetch(\'assets/includes/save-booking.php\', {
             method: \'POST\',
             body: formData
@@ -957,6 +980,7 @@ else {
         })
         .then(response => {
             if (!response.success) {
+                window.AirportPayHereCheckout.close(checkoutWindow);
                 submitBtn.disabled = false;
                 submitBtn.textContent = \'Reserve Now\';
 
@@ -969,6 +993,21 @@ else {
                 return;
             }
 
+            if (response.checkout) {
+                const opened = window.AirportPayHereCheckout.submit(checkoutWindow, response.checkout);
+                const slotElement = slots.find(s => s.dataset.slot === payload.slot);
+                if (slotElement) slotElement.classList.add(\'booked\');
+                modal.style.display = \'none\';
+                bookingForm.reset();
+                submitBtn.disabled = false;
+                submitBtn.textContent = \'Reserve Now\';
+                Swal.fire({
+                    icon: opened ? \'success\' : \'info\',
+                    title: \'Booking saved\',
+                    text: `Reference: ${response.reference}. ${opened ? \'Complete your payment in the PayHere tab.\' : \'The payment tab was closed. Your booking is unpaid; contact us to arrange payment.\'}`
+                });
+                return;
+            }
             Swal.fire({
                 icon: \'success\',
                 title: \'Booking Successful\',
@@ -991,6 +1030,7 @@ else {
             bookingForm.reset();
         })
         .catch(error => {
+            window.AirportPayHereCheckout.close(checkoutWindow);
             submitBtn.disabled = false;
             submitBtn.textContent = \'Reserve Now\';
 
@@ -1376,8 +1416,9 @@ document.addEventListener(\'DOMContentLoaded\', function () {
     <nav class="navbar navbar-expand-lg p-lg-0">
         <div class="container d-flex align-items-center justify-content-between">
 
-            <a class="navbar-brand" href="./">
-                <img src="assets/images/logo.png" alt="Explore Vacations | Logo">
+            <!-- inline-block + no padding so the % positions of holly/stars match the logo image -->
+            <a class="navbar-brand" href="./" style="position:relative;display:inline-block;flex:0 0 150px;width:150px;padding:0;">
+                <img class="navbar-logo" src="assets/images/logo-christmas.png" alt="Airport Parking | Logo" style="display:block;width:100%;height:auto;max-height:54px;object-fit:contain;">
             </a>
 
             <button class="navbar-toggler border-0" type="button"
@@ -1397,12 +1438,9 @@ document.addEventListener(\'DOMContentLoaded\', function () {
                         <li class="nav-item"><a class="nav-link" href="index.php?id=4">FAQ</a></li>
                         <li class="nav-item"><a class="nav-link" href="index.php?id=5">Gallery</a></li>
                         <li class="nav-item"><a class="nav-link" href="index.php?id=3">Contact</a></li>
-     <li class="nav-item">
-    <a class="nav-link" href="index.php?id=6" style="white-space: nowrap;">
-        My Account
-    </a>
-</li>
-
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.php?id=6" style="white-space: nowrap;">My Account</a>
+                        </li>
                     </ul>
                 </div>
             </div>
@@ -1413,18 +1451,105 @@ document.addEventListener(\'DOMContentLoaded\', function () {
 </header>
 
 <script>
+/* ---------- Navbar: add "scrolled" class on scroll ---------- */
 window.addEventListener("scroll", function () {
     const navbar = document.querySelector(".navbar");
-
     if (window.scrollY > 50) {
         navbar.classList.add("scrolled");
     } else {
         navbar.classList.remove("scrolled");
     }
 });
+
+/* ---------- Seasonal: falling snow (home page only) ---------- */
+(function () {
+    var path = window.location.pathname.replace(/\\/+$/, \'\');
+    var pageId = new URLSearchParams(window.location.search).get(\'id\');
+    var isHome = document.body.classList.contains(\'home-page\') || path === \'\' || path === \'/airport\' || path.endsWith(\'/index.html\') || (path.endsWith(\'/index.php\') && (!pageId || pageId === \'1\'));
+    if (!isHome) return;
+
+    var snowLayer = document.createElement(\'div\');
+    snowLayer.className = \'hd-snow-layer\';
+    snowLayer.setAttribute(\'aria-hidden\', \'true\');
+    document.body.appendChild(snowLayer);
+
+    var flakeCount = window.innerWidth <= 768 ? 22 : 38;
+    for (var i = 0; i < flakeCount; i++) {
+        var flake = document.createElement(\'span\');
+        var dot = document.createElement(\'span\');
+        var isGlyph = i % 3 === 0;
+        var fallDuration = (8 + Math.random() * 7).toFixed(2);
+        var swayDuration = (3 + Math.random() * 3).toFixed(2);
+        var delay = (-Math.random() * parseFloat(fallDuration)).toFixed(2);
+        var swayDist = (8 + Math.random() * 16).toFixed(1);
+        var opacity = (0.45 + Math.random() * 0.45).toFixed(2);
+
+        flake.className = \'hd-snowflake\' + (isGlyph ? \' hd-snowflake--glyph\' : \'\');
+        dot.className = \'hd-snowflake-dot\';
+
+        flake.style.left = (Math.random() * 100).toFixed(2) + \'%\';
+        flake.style.animationDuration = fallDuration + \'s\';
+        flake.style.animationDelay = delay + \'s\';
+        flake.style.setProperty(\'--hd-snow-opacity\', opacity);
+
+        dot.style.animationDuration = swayDuration + \'s\';
+        dot.style.animationDelay = (-Math.random() * 4).toFixed(2) + \'s\';
+        dot.style.setProperty(\'--hd-sway\', swayDist + \'px\');
+
+        if (isGlyph) {
+            var glyphSize = (13 + Math.random() * 8).toFixed(1) + \'px\';
+            flake.style.width = glyphSize;
+            flake.style.height = glyphSize;
+            dot.style.fontSize = glyphSize;
+            dot.textContent = \'\\u2744\\uFE0E\';
+            dot.style.setProperty(\'color\', \'rgba(255,255,255,0.92)\', \'important\');
+            dot.style.setProperty(\'background\', \'none\', \'important\');
+            dot.style.borderRadius = \'0\';
+            dot.style.textShadow = \'0 0 2px rgba(255,255,255,0.25)\';
+        } else {
+            var dotSize = (5 + Math.random() * 6).toFixed(1) + \'px\';
+            flake.style.width = dotSize;
+            flake.style.height = dotSize;
+            /* light-blue dot (delete this line for white snow on dark pages) */
+            dot.style.background = \'radial-gradient(circle, rgba(120,175,230,0.95) 0%, rgba(120,175,230,0.6) 55%, rgba(120,175,230,0) 100%)\';
+        }
+
+        flake.appendChild(dot);
+        snowLayer.appendChild(flake);
+    }
+})();
+
+/* ---------- Seasonal: holly + twinkling stars on logo (no hat) ---------- */
+/* Positions are set inline so the existing CSS does not need to change */
+(function () {
+    var star = function (n, color, pos) {
+        return \'<svg class="hd-xmas-star hd-xmas-star--\' + n + \'" style="\' + pos + \'" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">\' +
+            \'<path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z" fill="\' + color + \'"/>\' +
+        \'</svg>\';
+    };
+
+    var xmasDecor =
+        \'<svg class="hd-xmas-holly" style="left:50.5%;top:-2%;width:11%;" viewBox="0 0 44 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">\' +
+            \'<path d="M26 24 C17 25, 10 21, 4 14 C9 13, 12 10, 11 5 C17 8, 22 13, 26 21 Z" fill="#1E7A46"/>\' +
+            \'<path d="M26 24 C17 25, 10 21, 4 14 C12 17, 19 20, 26 22 Z" fill="#145A32" opacity="0.55"/>\' +
+            \'<path d="M24 22 C24 13, 28 7, 35 3 C35 8, 38 11, 42 12 C38 17, 33 21, 26 23 Z" fill="#259254"/>\' +
+            \'<circle cx="24.5" cy="24.5" r="4.2" fill="#D62828"/>\' +
+            \'<circle cx="29.5" cy="26.5" r="3.8" fill="#B91C1C"/>\' +
+            \'<circle cx="23" cy="29.5" r="3.5" fill="#EF4444"/>\' +
+            \'<circle cx="23.2" cy="23.2" r="1.1" fill="#FFD6D6"/>\' +
+            \'<circle cx="28.3" cy="25.3" r="0.9" fill="#FFD6D6"/>\' +
+        \'</svg>\' +
+        star(1, \'#F6D365\', \'left:54%;top:4%;width:6%;\') +
+        star(2, \'#C5A15A\', \'left:92%;top:60%;width:5%;\') +
+        star(3, \'#C5A15A\', \'left:36%;top:30%;width:4.5%;\');
+
+    document.querySelectorAll(\'.navbar-brand, .footer-brand\').forEach(function (brand) {
+        if (brand.querySelector(\'.navbar-logo, .footer-logo\') && !brand.querySelector(\'.hd-xmas-holly\')) {
+            brand.insertAdjacentHTML(\'beforeend\', xmasDecor);
+        }
+    });
+})();
 </script>
-
-
 <body id = "homePage">
     <!-- Home hero starts -->
     <section id="homeHero">
@@ -1743,12 +1868,10 @@ window.addEventListener("scroll", function () {
                                         <input type="text" id="slot-number" readonly>
                                     </div>
 
-                                   <div class="form-group">
+                                   <div class="vehicle-fields-column"><div class="form-group">
                                         <label>Vehicle Number <span class="text-danger">*</span></label>
                                         <input type="text" id="vehicle_number" placeholder="Enter Vehicle Number" required>
-                                    </div>
-
-                                    <div class="form-group">
+                                    </div><div class="form-group">
                                         <label>Vehicle Type <span class="text-danger">*</span></label>
                                         <select class="form-select" id="vehicle-type" required>
                                             <option value="">Select vehicle</option>
@@ -1756,7 +1879,7 @@ window.addEventListener("scroll", function () {
                                             <option value="van">Van</option>
                                             <option value="bus">Bus</option>
                                         </select>
-                                    </div>
+                                    </div></div>
 
                                     <div class="form-group">
                                         <label>Flight Number <span class="text-danger">*</span></label>
@@ -1830,6 +1953,14 @@ window.addEventListener("scroll", function () {
                                         <p id="promo-shuttle-note" class="small mb-1">**To receive free shuttle with an eligible promo code, select Shuttle One Way or Shuttle Two Way above. If no shuttle is selected, free shuttle is not included in your booking.</p>
                                         <p id="promo-savings" role="status" aria-live="polite" class="small mb-1"></p>
                                     </div>
+                                    <div class="form-group mt-2">
+                                        <label for="payment-choice">Payment option</label>
+                                        <select class="form-select" id="payment-choice" name="paymentChoice" required>
+                                            <option value="pay_at_arrival">Pay at arrival</option>
+                                            <option value="pay_now">Pay now</option>
+                                        </select>
+                                        <p class="small text-danger" style="font-size:12px;line-height:1.4">Pay now opens secure PayHere checkout in a new tab after your booking is saved.</p>
+                                    </div>
                                     <div class="price-summary mt-2">
                                         <p>
                                             <strong>Total Days:</strong>
@@ -1851,6 +1982,14 @@ window.addEventListener("scroll", function () {
                                             <li>If the end time is extended, up to <b>2 hours</b> will be <b>waived off</b>, extensions between <b>2 and 8 hours</b> will incur a <b>50%</b> charge, and extensions <b>beyond 8 hours</b> will be <b>charged as a full day</b>.</li>
                                         </ul>
                                     </div>
+                                    <div id="pay-now-terms" style="grid-column:1 / -1;margin:0" hidden>
+    <strong>Terms and conditions (sample)</strong>
+    <ul style="margin:4px 0 0;padding-left:18px">
+        <li>Refund policy: Cancellations made at least 24 hours before arrival are eligible for a refund, processed within 5–7 working days.</li>
+        <li>Late cancellations and no-shows are non-refundable.</li>
+        <li>Booking date changes are subject to availability. Additional charges may apply if the parking duration increases.</li>
+    </ul>
+</div>
                                     <button type="submit" id="submit-booking-btn">Reserve Now</button>
                                     <!-- <div class="booking-notes mt-3">
                                         <p><strong>Important Notice:</strong></p>
@@ -2138,6 +2277,7 @@ window.addEventListener("scroll", function () {
         });
     </script>
 
+<script src="assets/js/booking-payhere.js"></script>
 <script src="assets/js/booking-promotions.js"></script>
 <script>
 document.addEventListener(\'DOMContentLoaded\', () => {
@@ -2312,6 +2452,7 @@ else {
         const passportFile = document.getElementById(\'passport_copy_image_url\').files[0];
 
         const payload = {
+            paymentChoice: document.getElementById(\'payment-choice\').value,
             slot: slotInput.value,
             vehicleType: document.getElementById(\'vehicle-type\').value,
             hometown: document.getElementById(\'hometown\').value,
@@ -2356,6 +2497,13 @@ else {
 
         console.log(\'===================================\');
 
+        const checkoutWindow = payload.paymentChoice === \'pay_now\' ? window.AirportPayHereCheckout.open() : null;
+        if (payload.paymentChoice === \'pay_now\' && !checkoutWindow) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = \'Reserve Now\';
+            Swal.fire({icon: \'info\', title: \'Allow a new tab\', text: \'Please allow pop-ups for this site, then click Reserve Now again. Your booking has not been saved yet.\'});
+            return;
+        }
         fetch(\'assets/includes/save-booking.php\', {
             method: \'POST\',
             body: formData
@@ -2367,6 +2515,7 @@ else {
         })
         .then(response => {
             if (!response.success) {
+                window.AirportPayHereCheckout.close(checkoutWindow);
                 submitBtn.disabled = false;
                 submitBtn.textContent = \'Reserve Now\';
 
@@ -2379,6 +2528,21 @@ else {
                 return;
             }
 
+            if (response.checkout) {
+                const opened = window.AirportPayHereCheckout.submit(checkoutWindow, response.checkout);
+                const slotElement = slots.find(s => s.dataset.slot === payload.slot);
+                if (slotElement) slotElement.classList.add(\'booked\');
+                modal.style.display = \'none\';
+                bookingForm.reset();
+                submitBtn.disabled = false;
+                submitBtn.textContent = \'Reserve Now\';
+                Swal.fire({
+                    icon: opened ? \'success\' : \'info\',
+                    title: \'Booking saved\',
+                    text: `Reference: ${response.reference}. ${opened ? \'Complete your payment in the PayHere tab.\' : \'The payment tab was closed. Your booking is unpaid; contact us to arrange payment.\'}`
+                });
+                return;
+            }
             Swal.fire({
                 icon: \'success\',
                 title: \'Booking Successful\',
@@ -2401,6 +2565,7 @@ else {
             bookingForm.reset();
         })
         .catch(error => {
+            window.AirportPayHereCheckout.close(checkoutWindow);
             submitBtn.disabled = false;
             submitBtn.textContent = \'Reserve Now\';
 
@@ -2890,8 +3055,9 @@ document.addEventListener(\'DOMContentLoaded\', function () {
     <nav class="navbar navbar-expand-lg p-lg-0">
         <div class="container d-flex align-items-center justify-content-between">
 
-            <a class="navbar-brand" href="./">
-                <img src="assets/images/logo.png" alt="Explore Vacations | Logo">
+            <!-- inline-block + no padding so the % positions of holly/stars match the logo image -->
+            <a class="navbar-brand" href="./" style="position:relative;display:inline-block;flex:0 0 150px;width:150px;padding:0;">
+                <img class="navbar-logo" src="assets/images/logo-christmas.png" alt="Airport Parking | Logo" style="display:block;width:100%;height:auto;max-height:54px;object-fit:contain;">
             </a>
 
             <button class="navbar-toggler border-0" type="button"
@@ -2911,12 +3077,9 @@ document.addEventListener(\'DOMContentLoaded\', function () {
                         <li class="nav-item"><a class="nav-link" href="index.php?id=4">FAQ</a></li>
                         <li class="nav-item"><a class="nav-link" href="index.php?id=5">Gallery</a></li>
                         <li class="nav-item"><a class="nav-link" href="index.php?id=3">Contact</a></li>
-     <li class="nav-item">
-    <a class="nav-link" href="index.php?id=6" style="white-space: nowrap;">
-        My Account
-    </a>
-</li>
-
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.php?id=6" style="white-space: nowrap;">My Account</a>
+                        </li>
                     </ul>
                 </div>
             </div>
@@ -2927,18 +3090,105 @@ document.addEventListener(\'DOMContentLoaded\', function () {
 </header>
 
 <script>
+/* ---------- Navbar: add "scrolled" class on scroll ---------- */
 window.addEventListener("scroll", function () {
     const navbar = document.querySelector(".navbar");
-
     if (window.scrollY > 50) {
         navbar.classList.add("scrolled");
     } else {
         navbar.classList.remove("scrolled");
     }
 });
-</script>
 
-',
+/* ---------- Seasonal: falling snow (home page only) ---------- */
+(function () {
+    var path = window.location.pathname.replace(/\\/+$/, \'\');
+    var pageId = new URLSearchParams(window.location.search).get(\'id\');
+    var isHome = document.body.classList.contains(\'home-page\') || path === \'\' || path === \'/airport\' || path.endsWith(\'/index.html\') || (path.endsWith(\'/index.php\') && (!pageId || pageId === \'1\'));
+    if (!isHome) return;
+
+    var snowLayer = document.createElement(\'div\');
+    snowLayer.className = \'hd-snow-layer\';
+    snowLayer.setAttribute(\'aria-hidden\', \'true\');
+    document.body.appendChild(snowLayer);
+
+    var flakeCount = window.innerWidth <= 768 ? 22 : 38;
+    for (var i = 0; i < flakeCount; i++) {
+        var flake = document.createElement(\'span\');
+        var dot = document.createElement(\'span\');
+        var isGlyph = i % 3 === 0;
+        var fallDuration = (8 + Math.random() * 7).toFixed(2);
+        var swayDuration = (3 + Math.random() * 3).toFixed(2);
+        var delay = (-Math.random() * parseFloat(fallDuration)).toFixed(2);
+        var swayDist = (8 + Math.random() * 16).toFixed(1);
+        var opacity = (0.45 + Math.random() * 0.45).toFixed(2);
+
+        flake.className = \'hd-snowflake\' + (isGlyph ? \' hd-snowflake--glyph\' : \'\');
+        dot.className = \'hd-snowflake-dot\';
+
+        flake.style.left = (Math.random() * 100).toFixed(2) + \'%\';
+        flake.style.animationDuration = fallDuration + \'s\';
+        flake.style.animationDelay = delay + \'s\';
+        flake.style.setProperty(\'--hd-snow-opacity\', opacity);
+
+        dot.style.animationDuration = swayDuration + \'s\';
+        dot.style.animationDelay = (-Math.random() * 4).toFixed(2) + \'s\';
+        dot.style.setProperty(\'--hd-sway\', swayDist + \'px\');
+
+        if (isGlyph) {
+            var glyphSize = (13 + Math.random() * 8).toFixed(1) + \'px\';
+            flake.style.width = glyphSize;
+            flake.style.height = glyphSize;
+            dot.style.fontSize = glyphSize;
+            dot.textContent = \'\\u2744\\uFE0E\';
+            dot.style.setProperty(\'color\', \'rgba(255,255,255,0.92)\', \'important\');
+            dot.style.setProperty(\'background\', \'none\', \'important\');
+            dot.style.borderRadius = \'0\';
+            dot.style.textShadow = \'0 0 2px rgba(255,255,255,0.25)\';
+        } else {
+            var dotSize = (5 + Math.random() * 6).toFixed(1) + \'px\';
+            flake.style.width = dotSize;
+            flake.style.height = dotSize;
+            /* light-blue dot (delete this line for white snow on dark pages) */
+            dot.style.background = \'radial-gradient(circle, rgba(120,175,230,0.95) 0%, rgba(120,175,230,0.6) 55%, rgba(120,175,230,0) 100%)\';
+        }
+
+        flake.appendChild(dot);
+        snowLayer.appendChild(flake);
+    }
+})();
+
+/* ---------- Seasonal: holly + twinkling stars on logo (no hat) ---------- */
+/* Positions are set inline so the existing CSS does not need to change */
+(function () {
+    var star = function (n, color, pos) {
+        return \'<svg class="hd-xmas-star hd-xmas-star--\' + n + \'" style="\' + pos + \'" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">\' +
+            \'<path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z" fill="\' + color + \'"/>\' +
+        \'</svg>\';
+    };
+
+    var xmasDecor =
+        \'<svg class="hd-xmas-holly" style="left:50.5%;top:-2%;width:11%;" viewBox="0 0 44 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">\' +
+            \'<path d="M26 24 C17 25, 10 21, 4 14 C9 13, 12 10, 11 5 C17 8, 22 13, 26 21 Z" fill="#1E7A46"/>\' +
+            \'<path d="M26 24 C17 25, 10 21, 4 14 C12 17, 19 20, 26 22 Z" fill="#145A32" opacity="0.55"/>\' +
+            \'<path d="M24 22 C24 13, 28 7, 35 3 C35 8, 38 11, 42 12 C38 17, 33 21, 26 23 Z" fill="#259254"/>\' +
+            \'<circle cx="24.5" cy="24.5" r="4.2" fill="#D62828"/>\' +
+            \'<circle cx="29.5" cy="26.5" r="3.8" fill="#B91C1C"/>\' +
+            \'<circle cx="23" cy="29.5" r="3.5" fill="#EF4444"/>\' +
+            \'<circle cx="23.2" cy="23.2" r="1.1" fill="#FFD6D6"/>\' +
+            \'<circle cx="28.3" cy="25.3" r="0.9" fill="#FFD6D6"/>\' +
+        \'</svg>\' +
+        star(1, \'#F6D365\', \'left:54%;top:4%;width:6%;\') +
+        star(2, \'#C5A15A\', \'left:92%;top:60%;width:5%;\') +
+        star(3, \'#C5A15A\', \'left:36%;top:30%;width:4.5%;\');
+
+    document.querySelectorAll(\'.navbar-brand, .footer-brand\').forEach(function (brand) {
+        if (brand.querySelector(\'.navbar-logo, .footer-logo\') && !brand.querySelector(\'.hd-xmas-holly\')) {
+            brand.insertAdjacentHTML(\'beforeend\', xmasDecor);
+        }
+    });
+})();
+</script>',
     '[[$footer?]]' => '<footer>
     <div class="container">
         <div class="row">
@@ -3252,6 +3502,9 @@ window.addEventListener("scroll", function () {
         ),
         'policies' => 
         array (
+          'web' => 
+          array (
+          ),
         ),
         'source' => 
         array (
@@ -3305,8 +3558,9 @@ window.addEventListener("scroll", function () {
     <nav class="navbar navbar-expand-lg p-lg-0">
         <div class="container d-flex align-items-center justify-content-between">
 
-            <a class="navbar-brand" href="./">
-                <img src="assets/images/logo.png" alt="Explore Vacations | Logo">
+            <!-- inline-block + no padding so the % positions of holly/stars match the logo image -->
+            <a class="navbar-brand" href="./" style="position:relative;display:inline-block;flex:0 0 150px;width:150px;padding:0;">
+                <img class="navbar-logo" src="assets/images/logo-christmas.png" alt="Airport Parking | Logo" style="display:block;width:100%;height:auto;max-height:54px;object-fit:contain;">
             </a>
 
             <button class="navbar-toggler border-0" type="button"
@@ -3326,12 +3580,9 @@ window.addEventListener("scroll", function () {
                         <li class="nav-item"><a class="nav-link" href="[[~4]]">FAQ</a></li>
                         <li class="nav-item"><a class="nav-link" href="[[~5]]">Gallery</a></li>
                         <li class="nav-item"><a class="nav-link" href="[[~3]]">Contact</a></li>
-     <li class="nav-item">
-    <a class="nav-link" href="[[~6]]" style="white-space: nowrap;">
-        My Account
-    </a>
-</li>
-
+                        <li class="nav-item">
+                            <a class="nav-link" href="[[~6]]" style="white-space: nowrap;">My Account</a>
+                        </li>
                     </ul>
                 </div>
             </div>
@@ -3342,18 +3593,105 @@ window.addEventListener("scroll", function () {
 </header>
 
 <script>
+/* ---------- Navbar: add "scrolled" class on scroll ---------- */
 window.addEventListener("scroll", function () {
     const navbar = document.querySelector(".navbar");
-
     if (window.scrollY > 50) {
         navbar.classList.add("scrolled");
     } else {
         navbar.classList.remove("scrolled");
     }
 });
-</script>
 
-',
+/* ---------- Seasonal: falling snow (home page only) ---------- */
+(function () {
+    var path = window.location.pathname.replace(/\\/+$/, \'\');
+    var pageId = new URLSearchParams(window.location.search).get(\'id\');
+    var isHome = document.body.classList.contains(\'home-page\') || path === \'\' || path === \'/airport\' || path.endsWith(\'/index.html\') || (path.endsWith(\'/index.php\') && (!pageId || pageId === \'1\'));
+    if (!isHome) return;
+
+    var snowLayer = document.createElement(\'div\');
+    snowLayer.className = \'hd-snow-layer\';
+    snowLayer.setAttribute(\'aria-hidden\', \'true\');
+    document.body.appendChild(snowLayer);
+
+    var flakeCount = window.innerWidth <= 768 ? 22 : 38;
+    for (var i = 0; i < flakeCount; i++) {
+        var flake = document.createElement(\'span\');
+        var dot = document.createElement(\'span\');
+        var isGlyph = i % 3 === 0;
+        var fallDuration = (8 + Math.random() * 7).toFixed(2);
+        var swayDuration = (3 + Math.random() * 3).toFixed(2);
+        var delay = (-Math.random() * parseFloat(fallDuration)).toFixed(2);
+        var swayDist = (8 + Math.random() * 16).toFixed(1);
+        var opacity = (0.45 + Math.random() * 0.45).toFixed(2);
+
+        flake.className = \'hd-snowflake\' + (isGlyph ? \' hd-snowflake--glyph\' : \'\');
+        dot.className = \'hd-snowflake-dot\';
+
+        flake.style.left = (Math.random() * 100).toFixed(2) + \'%\';
+        flake.style.animationDuration = fallDuration + \'s\';
+        flake.style.animationDelay = delay + \'s\';
+        flake.style.setProperty(\'--hd-snow-opacity\', opacity);
+
+        dot.style.animationDuration = swayDuration + \'s\';
+        dot.style.animationDelay = (-Math.random() * 4).toFixed(2) + \'s\';
+        dot.style.setProperty(\'--hd-sway\', swayDist + \'px\');
+
+        if (isGlyph) {
+            var glyphSize = (13 + Math.random() * 8).toFixed(1) + \'px\';
+            flake.style.width = glyphSize;
+            flake.style.height = glyphSize;
+            dot.style.fontSize = glyphSize;
+            dot.textContent = \'\\u2744\\uFE0E\';
+            dot.style.setProperty(\'color\', \'rgba(255,255,255,0.92)\', \'important\');
+            dot.style.setProperty(\'background\', \'none\', \'important\');
+            dot.style.borderRadius = \'0\';
+            dot.style.textShadow = \'0 0 2px rgba(255,255,255,0.25)\';
+        } else {
+            var dotSize = (5 + Math.random() * 6).toFixed(1) + \'px\';
+            flake.style.width = dotSize;
+            flake.style.height = dotSize;
+            /* light-blue dot (delete this line for white snow on dark pages) */
+            dot.style.background = \'radial-gradient(circle, rgba(120,175,230,0.95) 0%, rgba(120,175,230,0.6) 55%, rgba(120,175,230,0) 100%)\';
+        }
+
+        flake.appendChild(dot);
+        snowLayer.appendChild(flake);
+    }
+})();
+
+/* ---------- Seasonal: holly + twinkling stars on logo (no hat) ---------- */
+/* Positions are set inline so the existing CSS does not need to change */
+(function () {
+    var star = function (n, color, pos) {
+        return \'<svg class="hd-xmas-star hd-xmas-star--\' + n + \'" style="\' + pos + \'" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">\' +
+            \'<path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z" fill="\' + color + \'"/>\' +
+        \'</svg>\';
+    };
+
+    var xmasDecor =
+        \'<svg class="hd-xmas-holly" style="left:50.5%;top:-2%;width:11%;" viewBox="0 0 44 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">\' +
+            \'<path d="M26 24 C17 25, 10 21, 4 14 C9 13, 12 10, 11 5 C17 8, 22 13, 26 21 Z" fill="#1E7A46"/>\' +
+            \'<path d="M26 24 C17 25, 10 21, 4 14 C12 17, 19 20, 26 22 Z" fill="#145A32" opacity="0.55"/>\' +
+            \'<path d="M24 22 C24 13, 28 7, 35 3 C35 8, 38 11, 42 12 C38 17, 33 21, 26 23 Z" fill="#259254"/>\' +
+            \'<circle cx="24.5" cy="24.5" r="4.2" fill="#D62828"/>\' +
+            \'<circle cx="29.5" cy="26.5" r="3.8" fill="#B91C1C"/>\' +
+            \'<circle cx="23" cy="29.5" r="3.5" fill="#EF4444"/>\' +
+            \'<circle cx="23.2" cy="23.2" r="1.1" fill="#FFD6D6"/>\' +
+            \'<circle cx="28.3" cy="25.3" r="0.9" fill="#FFD6D6"/>\' +
+        \'</svg>\' +
+        star(1, \'#F6D365\', \'left:54%;top:4%;width:6%;\') +
+        star(2, \'#C5A15A\', \'left:92%;top:60%;width:5%;\') +
+        star(3, \'#C5A15A\', \'left:36%;top:30%;width:4.5%;\');
+
+    document.querySelectorAll(\'.navbar-brand, .footer-brand\').forEach(function (brand) {
+        if (brand.querySelector(\'.navbar-logo, .footer-logo\') && !brand.querySelector(\'.hd-xmas-holly\')) {
+            brand.insertAdjacentHTML(\'beforeend\', xmasDecor);
+        }
+    });
+})();
+</script>',
           'locked' => false,
           'properties' => 
           array (
@@ -3388,8 +3726,9 @@ window.addEventListener("scroll", function () {
     <nav class="navbar navbar-expand-lg p-lg-0">
         <div class="container d-flex align-items-center justify-content-between">
 
-            <a class="navbar-brand" href="./">
-                <img src="assets/images/logo.png" alt="Explore Vacations | Logo">
+            <!-- inline-block + no padding so the % positions of holly/stars match the logo image -->
+            <a class="navbar-brand" href="./" style="position:relative;display:inline-block;flex:0 0 150px;width:150px;padding:0;">
+                <img class="navbar-logo" src="assets/images/logo-christmas.png" alt="Airport Parking | Logo" style="display:block;width:100%;height:auto;max-height:54px;object-fit:contain;">
             </a>
 
             <button class="navbar-toggler border-0" type="button"
@@ -3409,12 +3748,9 @@ window.addEventListener("scroll", function () {
                         <li class="nav-item"><a class="nav-link" href="[[~4]]">FAQ</a></li>
                         <li class="nav-item"><a class="nav-link" href="[[~5]]">Gallery</a></li>
                         <li class="nav-item"><a class="nav-link" href="[[~3]]">Contact</a></li>
-     <li class="nav-item">
-    <a class="nav-link" href="[[~6]]" style="white-space: nowrap;">
-        My Account
-    </a>
-</li>
-
+                        <li class="nav-item">
+                            <a class="nav-link" href="[[~6]]" style="white-space: nowrap;">My Account</a>
+                        </li>
                     </ul>
                 </div>
             </div>
@@ -3425,21 +3761,111 @@ window.addEventListener("scroll", function () {
 </header>
 
 <script>
+/* ---------- Navbar: add "scrolled" class on scroll ---------- */
 window.addEventListener("scroll", function () {
     const navbar = document.querySelector(".navbar");
-
     if (window.scrollY > 50) {
         navbar.classList.add("scrolled");
     } else {
         navbar.classList.remove("scrolled");
     }
 });
-</script>
 
-',
+/* ---------- Seasonal: falling snow (home page only) ---------- */
+(function () {
+    var path = window.location.pathname.replace(/\\/+$/, \'\');
+    var pageId = new URLSearchParams(window.location.search).get(\'id\');
+    var isHome = document.body.classList.contains(\'home-page\') || path === \'\' || path === \'/airport\' || path.endsWith(\'/index.html\') || (path.endsWith(\'/index.php\') && (!pageId || pageId === \'1\'));
+    if (!isHome) return;
+
+    var snowLayer = document.createElement(\'div\');
+    snowLayer.className = \'hd-snow-layer\';
+    snowLayer.setAttribute(\'aria-hidden\', \'true\');
+    document.body.appendChild(snowLayer);
+
+    var flakeCount = window.innerWidth <= 768 ? 22 : 38;
+    for (var i = 0; i < flakeCount; i++) {
+        var flake = document.createElement(\'span\');
+        var dot = document.createElement(\'span\');
+        var isGlyph = i % 3 === 0;
+        var fallDuration = (8 + Math.random() * 7).toFixed(2);
+        var swayDuration = (3 + Math.random() * 3).toFixed(2);
+        var delay = (-Math.random() * parseFloat(fallDuration)).toFixed(2);
+        var swayDist = (8 + Math.random() * 16).toFixed(1);
+        var opacity = (0.45 + Math.random() * 0.45).toFixed(2);
+
+        flake.className = \'hd-snowflake\' + (isGlyph ? \' hd-snowflake--glyph\' : \'\');
+        dot.className = \'hd-snowflake-dot\';
+
+        flake.style.left = (Math.random() * 100).toFixed(2) + \'%\';
+        flake.style.animationDuration = fallDuration + \'s\';
+        flake.style.animationDelay = delay + \'s\';
+        flake.style.setProperty(\'--hd-snow-opacity\', opacity);
+
+        dot.style.animationDuration = swayDuration + \'s\';
+        dot.style.animationDelay = (-Math.random() * 4).toFixed(2) + \'s\';
+        dot.style.setProperty(\'--hd-sway\', swayDist + \'px\');
+
+        if (isGlyph) {
+            var glyphSize = (13 + Math.random() * 8).toFixed(1) + \'px\';
+            flake.style.width = glyphSize;
+            flake.style.height = glyphSize;
+            dot.style.fontSize = glyphSize;
+            dot.textContent = \'\\u2744\\uFE0E\';
+            dot.style.setProperty(\'color\', \'rgba(255,255,255,0.92)\', \'important\');
+            dot.style.setProperty(\'background\', \'none\', \'important\');
+            dot.style.borderRadius = \'0\';
+            dot.style.textShadow = \'0 0 2px rgba(255,255,255,0.25)\';
+        } else {
+            var dotSize = (5 + Math.random() * 6).toFixed(1) + \'px\';
+            flake.style.width = dotSize;
+            flake.style.height = dotSize;
+            /* light-blue dot (delete this line for white snow on dark pages) */
+            dot.style.background = \'radial-gradient(circle, rgba(120,175,230,0.95) 0%, rgba(120,175,230,0.6) 55%, rgba(120,175,230,0) 100%)\';
+        }
+
+        flake.appendChild(dot);
+        snowLayer.appendChild(flake);
+    }
+})();
+
+/* ---------- Seasonal: holly + twinkling stars on logo (no hat) ---------- */
+/* Positions are set inline so the existing CSS does not need to change */
+(function () {
+    var star = function (n, color, pos) {
+        return \'<svg class="hd-xmas-star hd-xmas-star--\' + n + \'" style="\' + pos + \'" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">\' +
+            \'<path d="M12 1 L14.5 9.5 L23 12 L14.5 14.5 L12 23 L9.5 14.5 L1 12 L9.5 9.5 Z" fill="\' + color + \'"/>\' +
+        \'</svg>\';
+    };
+
+    var xmasDecor =
+        \'<svg class="hd-xmas-holly" style="left:50.5%;top:-2%;width:11%;" viewBox="0 0 44 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">\' +
+            \'<path d="M26 24 C17 25, 10 21, 4 14 C9 13, 12 10, 11 5 C17 8, 22 13, 26 21 Z" fill="#1E7A46"/>\' +
+            \'<path d="M26 24 C17 25, 10 21, 4 14 C12 17, 19 20, 26 22 Z" fill="#145A32" opacity="0.55"/>\' +
+            \'<path d="M24 22 C24 13, 28 7, 35 3 C35 8, 38 11, 42 12 C38 17, 33 21, 26 23 Z" fill="#259254"/>\' +
+            \'<circle cx="24.5" cy="24.5" r="4.2" fill="#D62828"/>\' +
+            \'<circle cx="29.5" cy="26.5" r="3.8" fill="#B91C1C"/>\' +
+            \'<circle cx="23" cy="29.5" r="3.5" fill="#EF4444"/>\' +
+            \'<circle cx="23.2" cy="23.2" r="1.1" fill="#FFD6D6"/>\' +
+            \'<circle cx="28.3" cy="25.3" r="0.9" fill="#FFD6D6"/>\' +
+        \'</svg>\' +
+        star(1, \'#F6D365\', \'left:54%;top:4%;width:6%;\') +
+        star(2, \'#C5A15A\', \'left:92%;top:60%;width:5%;\') +
+        star(3, \'#C5A15A\', \'left:36%;top:30%;width:4.5%;\');
+
+    document.querySelectorAll(\'.navbar-brand, .footer-brand\').forEach(function (brand) {
+        if (brand.querySelector(\'.navbar-logo, .footer-logo\') && !brand.querySelector(\'.hd-xmas-holly\')) {
+            brand.insertAdjacentHTML(\'beforeend\', xmasDecor);
+        }
+    });
+})();
+</script>',
         ),
         'policies' => 
         array (
+          'web' => 
+          array (
+          ),
         ),
         'source' => 
         array (
@@ -3688,6 +4114,9 @@ window.addEventListener("scroll", function () {
         ),
         'policies' => 
         array (
+          'web' => 
+          array (
+          ),
         ),
         'source' => 
         array (

@@ -1,4 +1,4 @@
-<?php if(time() > 1782455015){return null;} return array (
+<?php if(time() > 1796799085){return null;} return array (
   'modx' => 
   array (
     'updateable' => 1,
@@ -6,14 +6,14 @@
     array (
       0 => 
       array (
-        'version' => '3.2.1-pl',
-        'downloadId' => 'a1c54aa8-d971-4cd4-a279-340f6e806706',
+        'version' => '3.2.4-pl',
+        'downloadId' => 'a2986806-5b26-4fba-9e0c-100349da8dca',
       ),
     ),
     'latest' => 
     array (
-      'version' => '3.2.1-pl',
-      'downloadId' => 'a1c54aa8-d971-4cd4-a279-340f6e806706',
+      'version' => '3.2.4-pl',
+      'downloadId' => 'a2986806-5b26-4fba-9e0c-100349da8dca',
     ),
   ),
   'extras' => 

@@ -469,7 +469,7 @@ opacity: 0.7;
 }
 #homePage #reserve-slots .parking-building-wrapper .modal .modal-content .form-group input {
   padding: 8px 10px;
-  font-size: 14px;
+  font-size: 12px;
   border: 1px solid #ccc;
   border-radius: 4px;
 }
@@ -1451,4 +1451,159 @@ border-color: transparent;
     padding: 12px 14px;
     font-size: 14px;
     font-weight: 500;
+}
+
+
+/* ============================================================
+   SEASONAL EFFECTS (Home snow + Logo Christmas decor)
+   ============================================================ */
+ 
+/* Falling snowflakes — home page only */
+.hd-snow-layer {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1031;
+}
+ 
+.hd-snowflake {
+    position: absolute;
+    top: -20px;
+    will-change: transform, opacity;
+    animation: hd-snow-fall linear infinite;
+}
+ 
+.hd-snowflake-dot {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.65) 55%, rgba(255, 255, 255, 0) 100%)  !important;
+    animation: hd-snow-sway ease-in-out infinite alternate;
+}
+ 
+.hd-snowflake--glyph .hd-snowflake-dot {
+    background: none;
+    border-radius: 0;
+    color: rgba(255, 255, 255, 0.78) !important;
+    line-height: 1;
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.45)  !important;
+    user-select: none;
+}
+ 
+@keyframes hd-snow-fall {
+    0% {
+        transform: translate3d(0, -10px, 0);
+        opacity: 0;
+    }
+    8% {
+        opacity: var(--hd-snow-opacity, 0.75);
+    }
+    90% {
+        opacity: var(--hd-snow-opacity, 0.75);
+    }
+    100% {
+        transform: translate3d(0, 105vh, 0);
+        opacity: 0;
+    }
+}
+ 
+@keyframes hd-snow-sway {
+    0% {
+        transform: translate3d(calc(var(--hd-sway, 16px) * -1), 0, 0) rotate(0deg);
+    }
+    100% {
+        transform: translate3d(var(--hd-sway, 16px), 0, 0) rotate(25deg);
+    }
+}
+ 
+/* Christmas hat on header & footer logos — all pages */
+.navbar-brand {
+    position: relative;
+}
+ 
+.footer-brand {
+    position: relative;
+    display: inline-block;
+}
+ 
+.hd-xmas-hat {
+    position: absolute;
+    left: 46%;
+    top: -4%;
+    width: 28%;
+    height: auto;
+    pointer-events: none;
+    z-index: 3;
+    transform: rotate(12deg);
+    transform-origin: 35% 85%;
+    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.28));
+    transition: transform 0.3s ease;
+}
+ 
+.navbar-brand:hover .hd-xmas-hat,
+.footer-brand:hover .hd-xmas-hat {
+    transform: rotate(18deg) translateY(-1px);
+}
+ 
+/* Festive holly sprig + twinkling gold/white stars around logos */
+.hd-xmas-holly {
+    position: absolute;
+    left: 19%;
+    top: 8%;
+    width: 19%;
+    height: auto;
+    pointer-events: none;
+    z-index: 3;
+    transform: rotate(-14deg);
+    transform-origin: 80% 70%;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.28));
+    transition: transform 0.3s ease;
+}
+ 
+.navbar-brand:hover .hd-xmas-holly,
+.footer-brand:hover .hd-xmas-holly {
+    transform: rotate(-22deg) scale(1.06);
+}
+ 
+.hd-xmas-star {
+    position: absolute;
+    pointer-events: none;
+    z-index: 3;
+    width: 11%;
+    height: auto;
+    animation: hd-star-twinkle 2.6s ease-in-out infinite;
+    filter: drop-shadow(0 0 4px rgba(246, 211, 101, 0.65))  !important;
+}
+ 
+.hd-xmas-star--1 {
+    left: 17%;
+    top: -4%;
+    animation-delay: 0s;
+}
+ 
+.hd-xmas-star--2 {
+    left: 72%;
+    top: 12%;
+    width: 9.5%;
+    animation-delay: 0.9s;
+}
+ 
+.hd-xmas-star--3 {
+    left: 41%;
+    top: -7%;
+    width: 8.5%;
+    animation-delay: 1.7s;
+}
+ 
+@keyframes hd-star-twinkle {
+    0%, 100% {
+        opacity: 0.35;
+        transform: scale(0.72) rotate(0deg);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.15) rotate(18deg);
+    }
 }

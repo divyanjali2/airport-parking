@@ -38,7 +38,7 @@ try {
             rs.late_fee_amount,
             rs.handover_remark,
 
-            (COALESCE(rs.total_price_final, rs.total_price) - COALESCE(rs.cash_handover_checkin_amount, 0)) AS cash_collected
+            (GREATEST(0, COALESCE(rs.total_price_final, rs.total_price) - COALESCE((SELECT SUM(pp.amount) FROM payhere_payments pp WHERE pp.booking_id = rs.id AND pp.status = 'paid'), 0) - COALESCE(rs.cash_handover_checkin_amount, 0))) AS cash_collected
 
         FROM customer_handling ch
         INNER JOIN reserved_slots rs
@@ -83,7 +83,7 @@ try {
             rs.late_fee_amount,
             rs.handover_remark,
 
-            (COALESCE(rs.total_price_final, rs.total_price) - COALESCE(rs.cash_handover_checkin_amount, 0)) AS cash_collected
+            (GREATEST(0, COALESCE(rs.total_price_final, rs.total_price) - COALESCE((SELECT SUM(pp.amount) FROM payhere_payments pp WHERE pp.booking_id = rs.id AND pp.status = 'paid'), 0) - COALESCE(rs.cash_handover_checkin_amount, 0))) AS cash_collected
 
         FROM customer_handling ch
         INNER JOIN reserved_slots rs
@@ -135,7 +135,7 @@ try {
                     AND rs.total_price_final IS NOT NULL
                     AND rs.total_price_final != rs.total_price
                 THEN rs.total_price_final - rs.total_price
-                ELSE rs.total_price
+                ELSE GREATEST(0, rs.total_price - COALESCE((SELECT SUM(pp.amount) FROM payhere_payments pp WHERE pp.booking_id = rs.id AND pp.status = 'paid'), 0))
             END AS cash_collected
 
         FROM customer_handling ch

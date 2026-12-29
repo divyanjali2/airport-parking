@@ -36,8 +36,9 @@
                     u2.name AS handover_by_name,
                     COUNT(*) AS booking_count,
                     SUM(
-                        COALESCE(rs.total_price_final, rs.total_price, 0)
-                        - COALESCE(rs.cash_handover_checkin_amount, 0)
+                        GREATEST(0, COALESCE(rs.total_price_final, rs.total_price, 0)
+                        - COALESCE((SELECT SUM(pp.amount) FROM payhere_payments pp WHERE pp.booking_id = rs.id AND pp.status = 'paid'), 0)
+                        - COALESCE(rs.cash_handover_checkin_amount, 0))
                     ) AS total_amount,
                     GROUP_CONCAT(rs.reference_number ORDER BY rs.reference_number SEPARATOR ', ') AS reference_numbers,
                     'Checkout Amount' AS handover_label
@@ -85,8 +86,9 @@ $stmtAccepted = $conn->query("
             u4.name AS received_by_name,
             COUNT(*) AS booking_count,
             SUM(
-                COALESCE(rs.total_price_final, rs.total_price, 0)
-                - COALESCE(rs.cash_handover_checkin_amount, 0)
+                GREATEST(0, COALESCE(rs.total_price_final, rs.total_price, 0)
+                - COALESCE((SELECT SUM(pp.amount) FROM payhere_payments pp WHERE pp.booking_id = rs.id AND pp.status = 'paid'), 0)
+                - COALESCE(rs.cash_handover_checkin_amount, 0))
             ) AS total_amount,
             GROUP_CONCAT(rs.reference_number ORDER BY rs.reference_number SEPARATOR ', ') AS reference_numbers,
             'Checkout Amount' AS handover_label
@@ -119,7 +121,7 @@ $acceptedHandovers = $stmtAccepted->fetchAll(PDO::FETCH_ASSOC);
                         AND rs.total_price_final IS NOT NULL
                         AND rs.total_price_final != rs.total_price
                     THEN rs.total_price_final - rs.total_price
-                    ELSE rs.total_price
+                    ELSE GREATEST(0, rs.total_price - COALESCE((SELECT SUM(pp.amount) FROM payhere_payments pp WHERE pp.booking_id = rs.id AND pp.status = 'paid'), 0))
                 END AS cash_collected
             FROM customer_handling ch
             INNER JOIN reserved_slots rs ON rs.reference_number = ch.reference_number

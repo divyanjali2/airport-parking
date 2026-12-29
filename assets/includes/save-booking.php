@@ -13,9 +13,18 @@ use Dompdf\Options;
 require_once __DIR__ . '/../../vendor/autoload.php';
 require_once __DIR__ . '/db_connect.php';
 require_once __DIR__ . '/booking-pricing.php';
+require_once __DIR__ . '/payhere.php';
 
 try {
     $data = $_POST;
+    $paymentChoice = $data['paymentChoice'] ?? 'pay_at_arrival';
+    if (!in_array($paymentChoice, ['pay_now', 'pay_at_arrival'], true)) throw new InvalidArgumentException('Invalid payment choice.');
+    $payhereConfig = null;
+    $checkout = null;
+    if ($paymentChoice === 'pay_now') {
+        $payhereConfig = \AirportPayHere\ready();
+        if (!filter_var($data['email'] ?? '', FILTER_VALIDATE_EMAIL)) throw new InvalidArgumentException('Please enter a valid email address.');
+    }
     $required = [
         'slot','vehicleType','hometown',
         'startDate','endDate','name',
@@ -71,6 +80,7 @@ try {
     $data['days'] = $pricing['days'];
     $data['pricePerDay'] = $pricing['price_per_day'];
     $data['totalPrice'] = $pricing['total'];
+    if ($paymentChoice === 'pay_now' && $pricing['total'] <= 0) throw new InvalidArgumentException('This booking has no amount to pay. Please select Pay at arrival.');
     $data['extras'] = array_values(array_unique($data['extras'] ?? []));
 
     // ===============================
@@ -123,6 +133,8 @@ try {
     $meterReading = $data['meter_reading'] ?? null;
     $images = isset($data['images']) ? json_encode($data['images']) : null;
 
+    $conn->beginTransaction();
+
     $stmt = $conn->prepare("
         INSERT INTO reserved_slots (
         slot_number,
@@ -150,6 +162,8 @@ try {
         late_fee_amount,
         extra_services,
         booking_type,
+        payment_choice,
+        payment_status,
         created_by,
         remarks,
         is_trashed,
@@ -187,6 +201,8 @@ try {
         :lateFeeAmount,
         :extras,
         :bookingType,
+        :paymentChoice,
+        'Unpaid',
         :createdBy,
         :remarks,
         :isTrashed,
@@ -228,6 +244,7 @@ try {
         ':subtotalBeforeDiscount' => $pricing['subtotal'],
         ':extras'       => $extras,
         ':bookingType'  => $data['booking_type'] ?? 'website',
+        ':paymentChoice' => $paymentChoice,
         ':createdBy'    => $_SESSION['user_id'] ?? 'system',  
         ':remarks'      => $remarks,
         ':isTrashed'    => false,
@@ -240,6 +257,15 @@ try {
 
     // Schedule ERP delivery after the booking response has been sent.
     $erpBookingId = (string) $conn->lastInsertId();
+    if ($paymentChoice === 'pay_now') {
+        $order = 'AP-' . $erpBookingId . '-' . bin2hex(random_bytes(8));
+        $token = bin2hex(random_bytes(32));
+        $amount = number_format($pricing['total'], 2, '.', '');
+        $stmt = $conn->prepare('INSERT INTO payhere_payments (booking_id, order_id, return_token, amount) VALUES (?, ?, ?, ?)');
+        $stmt->execute([$erpBookingId, $order, $token, $amount]);
+        $checkout = \AirportPayHere\checkout($payhereConfig, $order, $amount, $data, $token);
+    }
+    $conn->commit();
     try {
         require_once __DIR__ . '/erp-platform-events.php';
         \AirportErpEvents\deferBooking($erpBookingId, $reference);
@@ -252,143 +278,9 @@ try {
     $stmtTotal->execute([':ref' => $reference]);
     $booking = $stmtTotal->fetch(PDO::FETCH_ASSOC);
 
-    $daysDecimal = (float)$booking['days'];
-    $formattedDuration = formatDaysHours($daysDecimal);
-    $pricePerDay = number_format((float)$booking['price_per_day'], 2);
-    $grandTotalFormatted = number_format((float)$booking['total_price'], 2);
-
-    $options = new Options();
-    $options->set('isRemoteEnabled', true);
-    $options->set('chroot', realpath(__DIR__ . '/../../'));
-    $dompdf = new Dompdf($options);
-
-    $logoPath = realpath(__DIR__ . '/../../assets/images/logo.png');
-    if (!$logoPath) {
-        throw new Exception("Logo image not found");
-    }
-
-    $html = "
-    <style>
-    body { font-family: Cambria; font-size: 12px; margin: 0; padding: 10px; border: 2px solid #105a85ff; }
-    .header { text-align: center; margin-bottom: 5px; }
-    .header img { max-width: 120px; margin-bottom: 5px; }
-    .company-details { text-align: center; font-size: 12px; margin-bottom: 5px; }
-    hr { border: 1px solid #000; margin: 5px 0 15px 0; }
-    .invoice-title { text-align: center; font-size: 24px; font-weight: bold; margin-bottom: 5px; }
-    .reference { text-align: center; font-size: 14px; margin-bottom: 20px; }
-    .info-table { width: 100%; margin-bottom: 20px; }
-    .info-table td { padding: 5px; vertical-align: top; }
-    .slot-table, .extras-table { width: 100%; border-collapse: collapse; margin-bottom: 10px; }
-    .slot-table th, .slot-table td, .extras-table th, .extras-table td { border: 1px solid #ddd; padding: 8px; text-align: left; }
-    .slot-table th, .extras-table th { background-color: #f2f2f2; }
-    .total-row { font-size:16px; font-weight: bold; text-align: right; margin-top: 5px; }
-    .footer { margin-top: 50px; text-align: center; font-size: 12px; }
-    </style>
-
-    <div class='header'>
-        <img src='file://{$logoPath}' alt='Logo'>
-    </div>
-
-    <div class='mt-3 company-details'>
-        <strong>Airport Parking</strong><br>
-        No. 371/5, Negombo Road, Seeduwa, Sri Lanka<br>
-        info@airportparking.lk | +94 76 141 4557
-    </div>
-
-    <hr>
-
-    <div class='invoice-title'>INVOICE</div>
-    <div class='reference'>Reference: {$reference}</div>
-
-    <table class='info-table'>
-    <tr>
-        <td>
-            <strong>Customer Details:</strong><br>
-            Name: {$data['name']}<br>
-            Email: {$data['email']}<br>
-            WhatsApp: {$data['whatsapp']}
-        </td>
-        <td>
-            <strong>Booking Details:</strong><br>
-            Flight Number: {$data['flightNumber']}<br>
-            Passenger Count: {$data['passenger_count']}<br>
-            Start Date: " . formatDateTime($data['startDate']) . "<br>
-            End Date: " . formatDateTime($data['endDate']) . "
-        </td>
-    </tr>
-    </table>
-
-    <table class='slot-table'>
-        <tr>
-            <th>Vehicle Number</th>
-            <th>Duration</th>
-            <th>Price / Day</th>
-        </tr>
-        <tr>
-            <td>{$data['vehicleNumber']}</td>
-            <td>{$formattedDuration}</td>
-            <td>{$pricePerDay}</td>
-        </tr>
-    </table>
-    ";
-
-    // ===============================
-    // EXTRAS TABLE IF PRESENT
-    // ===============================
-    $extraPrices = [
-        'Body Wash & Vacuum' => 1000,
-        'Shuttle One Way' => 500,
-        'Shuttle Two Way' => 1000
-    ];
-
-    if (!empty($data['extras'])) {
-        $html .= "
-        <table class='extras-table'>
-            <tr>
-                <th>Extra Service</th>
-                <th>Price</th>
-            </tr>";
-        foreach ($data['extras'] as $extra) {
-            $price = $extraPrices[$extra] ?? 0;
-            if ($pricing['shuttle_discount'] > 0 && strpos($extra, 'Shuttle ') === 0) {
-                $price = 'FREE (promo)';
-            }
-            $html .= "
-            <tr>
-                <td>{$extra}</td>
-                <td>{$price}</td>
-            </tr>";
-        }
-        $html .= "</table>";
-    }
-
-    // ===============================
-    // GRAND TOTAL
-    // ===============================
-    if ($pricing['promo_code']) {
-        $safePromoCode = htmlspecialchars($pricing['promo_code'], ENT_QUOTES, 'UTF-8');
-        $promoDiscountFormatted = number_format($pricing['promo_discount'], 2);
-        $html .= "<p>Promo code: {$safePromoCode}<br>Parking discount: LKR {$promoDiscountFormatted}</p>";
-        if (!$pricing['shuttle_discount']) {
-            $html .= '<p>Free shuttle is only included when a shuttle option is selected and the promo includes free shuttle.</p>';
-        }
-    }
-    $html .= "
-    <div class='total-row'>
-        <strong>Total: LKR {$grandTotalFormatted}</strong>
-    </div>
-
-    <div class='footer'>
-        Thank you for choosing Airport Parking Services!
-    </div>
-    ";
-
-    // ===============================
-    // RENDER PDF
-    // ===============================
-    $dompdf->loadHtml($html);
-    $dompdf->setPaper('A5', 'portrait');
-    $dompdf->render();
+    require_once __DIR__ . '/booking-invoice.php';
+    $data['paymentChoice'] = $paymentChoice;
+    $invoicePdf = \AirportBookingInvoice\render($data, $pricing, $reference);
 
     // ===============================
     // SAVE PDF
@@ -400,7 +292,7 @@ try {
 
     $pdfFile = "Invoice_{$reference}.pdf";
     $pdfPath = $invoiceDir . $pdfFile;
-    file_put_contents($pdfPath, $dompdf->output());
+    file_put_contents($pdfPath, $invoicePdf);
 
     $stmt = $conn->prepare("UPDATE reserved_slots SET pdf_path = :p WHERE reference_number = :r");
     $stmt->execute([
@@ -416,10 +308,13 @@ try {
         'success'   => true,
         'reference' => $reference,
         'pricing'   => $pricing,
+        'payment_choice' => $paymentChoice,
+        'checkout' => $checkout,
         'pdf_url'   => $baseUrl . '/assets/invoices/' . $pdfFile
     ]);
 
 } catch (Throwable $e) {
+    if ($conn->inTransaction()) $conn->rollBack();
     ob_clean();
     http_response_code($e instanceof InvalidArgumentException ? 422 : 500);
 

@@ -181,6 +181,11 @@
                         <div class="align-self-end">
                             <button id="exportCSV" class="btn btn-info">Export CSV</button>
                         </div>
+                        <div class="align-self-end">
+                            <button id="bulkDeleteBookings" class="btn btn-danger" type="button" disabled>
+                                <i class="bi bi-trash"></i> Delete selected (<span id="selectedBookingCount">0</span>)
+                            </button>
+                        </div>
                         <?php if (!empty($_SESSION['user_role']) && strtolower($_SESSION['user_role']) === 'admin'): ?>
                             <div class="align-self-end">
                                 <button id="openBalanceSheet" class="btn btn-secondary" style="display:none;">
@@ -193,6 +198,7 @@
                         <table id="bookingsTable" class="table table-bordered table-striped align-middle">
                            <thead>
                                 <tr class="table-dark">
+                                    <th><input type="checkbox" id="selectAllBookings" aria-label="Select all bookings on this page"></th>
                                     <th>#</th>
                                     <th>Booking Type</th>
                                     <th>Reference No</th>
@@ -207,6 +213,13 @@
                             <tbody>
                                 <?php foreach ($bookings as $i => $b): ?>
                                     <tr>
+                                        <td>
+                                            <?php if (strtolower($b['booking_status']) === 'pending'): ?>
+                                                <input type="checkbox" class="booking-select" value="<?= (int) $b['id'] ?>" data-reference="<?= htmlspecialchars($b['reference_number'], ENT_QUOTES, 'UTF-8') ?>" aria-label="Select reservation <?= htmlspecialchars($b['reference_number'], ENT_QUOTES, 'UTF-8') ?>">
+                                            <?php else: ?>
+                                                <span class="text-muted" title="Only pending bookings can be deleted">&mdash;</span>
+                                            <?php endif; ?>
+                                        </td>
                                         <td><?= $i + 1 ?></td>
                                         <td><?= ucfirst(htmlspecialchars($b['booking_type'])) ?></td>
                                         <td><?= htmlspecialchars($b['reference_number']) ?></td>
@@ -289,6 +302,16 @@
                                             <!-- Edit button -->
                                             <button class="btn btn-sm btn-outline-success edit-booking" data-id="<?= $b['id'] ?>">Edit</button>
 
+                                            <button
+                                                type="button"
+                                                class="btn btn-sm btn-outline-danger no-show-btn"
+                                                data-id="<?= (int) $b['id'] ?>"
+                                                data-reference="<?= htmlspecialchars($b['reference_number'], ENT_QUOTES, 'UTF-8') ?>"
+                                                title="Mark as No Show"
+                                                aria-label="Mark reservation <?= htmlspecialchars($b['reference_number'], ENT_QUOTES, 'UTF-8') ?> as no show">
+                                                <i class="bi bi-person-x"></i>
+                                            </button>
+
                                             <?php if (!empty($b['whatsapp_number']) && !empty($b['pdf_path'])): 
                                                 $waNumber = preg_replace('/\D+/', '', $b['whatsapp_number']);
                                                 $pdfPath = '/' . ltrim(str_replace('\\', '/', str_replace($_SERVER['DOCUMENT_ROOT'], '', $b['pdf_path'])), '/');
@@ -301,14 +324,18 @@
                                                     <i class="bi bi-whatsapp"></i>
                                                 </a>
 
-                                            <button 
-                                                type="button" 
-                                                class="btn btn-sm btn-danger no-show-btn" 
-                                                data-id="<?= $b['id'] ?>" 
-                                                data-reference="<?= htmlspecialchars($b['reference_number']) ?>" 
-                                                title="Mark as No Show">
-                                                <i class="bi bi-person-x"></i>
-                                            </button>
+                                            <?php endif; ?>
+
+                                            <?php if (strtolower($b['booking_status']) === 'pending'): ?>
+                                                <button
+                                                    type="button"
+                                                    class="btn btn-sm btn-outline-danger delete-booking-btn"
+                                                    data-id="<?= (int) $b['id'] ?>"
+                                                    data-reference="<?= htmlspecialchars($b['reference_number'], ENT_QUOTES, 'UTF-8') ?>"
+                                                    title="Delete pending reservation"
+                                                    aria-label="Delete pending reservation">
+                                                    <i class="bi bi-trash"></i>
+                                                </button>
                                             <?php endif; ?>
                                         </td>
                                     </tr>
@@ -334,27 +361,49 @@
                     </div>
                 </div>
             </div>
+            <div class="modal fade" id="deleteBookingModal" tabindex="-1" aria-labelledby="deleteBookingModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <form id="deleteBookingForm">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="deleteBookingModalLabel">Delete Reservation</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                            </div>
+                            <div class="modal-body">
+                                <p id="deleteBookingPrompt">Are you sure you want to permanently delete these pending reservations?</p>
+                                <ul id="deleteBookingSelectionList" class="mb-3"></ul>
+                                <div class="mb-3">
+                                    <label for="delete_booking_remark" class="form-label">Deletion remark <span class="text-danger">*</span></label>
+                                    <textarea id="delete_booking_remark" class="form-control" rows="3" maxlength="2000" required placeholder="Enter the reason for deleting"></textarea>
+                                </div>
+                                <p class="mb-0 text-danger">This action cannot be undone.</p>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                                <button type="submit" class="btn btn-danger">Delete Reservation</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
             <div class="modal fade" id="noShowModal" tabindex="-1" aria-labelledby="noShowModalLabel" aria-hidden="true">
                 <div class="modal-dialog">
                     <div class="modal-content">
                         <form id="noShowForm">
                             <div class="modal-header">
                                 <h5 class="modal-title" id="noShowModalLabel">Mark as No Show</h5>
-                                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                             </div>
                             <div class="modal-body">
                                 <input type="hidden" id="no_show_booking_id">
-
                                 <div class="mb-3">
-                                    <label class="form-label">Reference No</label>
+                                    <label for="no_show_reference" class="form-label">Reference No</label>
                                     <input type="text" id="no_show_reference" class="form-control" readonly>
                                 </div>
-
                                 <div class="mb-3">
                                     <label for="no_show_reason" class="form-label">Reason <span class="text-danger">*</span></label>
                                     <textarea id="no_show_reason" class="form-control" rows="4" placeholder="Enter reason" required></textarea>
                                 </div>
-
                                 <p class="mb-0 text-danger">This booking will be marked as no show and hidden from the active list.</p>
                             </div>
                             <div class="modal-footer">
@@ -379,46 +428,88 @@
 
 
     <script>
-        $(document).on('click', '.no-show-btn', function () {
-            $('#no_show_booking_id').val($(this).data('id'));
-            $('#no_show_reference').val($(this).data('reference'));
-            $('#no_show_reason').val('');
+        let reservationIdsToDelete = [];
+        const selectedReservationIds = new Map();
 
-            bootstrap.Modal.getOrCreateInstance(
-                document.getElementById('noShowModal')
-            ).show();
+        function updateSelectedBookingCount() {
+            const count = selectedReservationIds.size;
+            $('#selectedBookingCount').text(count);
+            $('#bulkDeleteBookings').prop('disabled', count === 0);
+            $('#selectAllBookings').prop('checked', $('.booking-select').length > 0 && $('.booking-select:not(:checked)').length === 0);
+        }
+
+        $(document).on('change', '.booking-select', function () {
+            const id = parseInt(this.value, 10);
+            if (this.checked) selectedReservationIds.set(id, $(this).data('reference'));
+            else selectedReservationIds.delete(id);
+            updateSelectedBookingCount();
         });
 
-        $(document).on('submit', '#noShowForm', function (e) {
+        $('#bookingsTable').on('draw.dt', function () {
+            $('.booking-select').each(function () {
+                this.checked = selectedReservationIds.has(parseInt(this.value, 10));
+            });
+            updateSelectedBookingCount();
+        });
+
+        $(document).on('change', '#selectAllBookings', function () {
+            $('.booking-select').each(function () {
+                const id = parseInt(this.value, 10);
+                this.checked = $('#selectAllBookings').prop('checked');
+                if (this.checked) selectedReservationIds.set(id, $(this).data('reference'));
+                else selectedReservationIds.delete(id);
+            });
+            updateSelectedBookingCount();
+        });
+
+        function showDeleteBookingModal(ids, reference) {
+            reservationIdsToDelete = ids;
+            $('#delete_booking_remark').val('');
+            if (ids.length === 1) {
+                $('#deleteBookingPrompt').text('Are you sure you want to permanently delete this pending reservation?');
+                $('#deleteBookingSelectionList').empty().append($('<li>').text(reference || selectedReservationIds.get(ids[0]) || 'Selected reservation'));
+            } else {
+                $('#deleteBookingPrompt').text(`Are you sure you want to permanently delete these ${ids.length} pending reservations?`);
+                const list = $('#deleteBookingSelectionList').empty();
+                ids.forEach(id => list.append($('<li>').text(selectedReservationIds.get(id) || 'Selected reservation')));
+            }
+            bootstrap.Modal.getOrCreateInstance(document.getElementById('deleteBookingModal')).show();
+        }
+
+        $(document).on('click', '.delete-booking-btn', function () {
+            showDeleteBookingModal([parseInt($(this).data('id'), 10)], $(this).data('reference'));
+        });
+
+        $(document).on('click', '#bulkDeleteBookings', function () {
+            const ids = Array.from(selectedReservationIds.keys());
+            if (ids.length) showDeleteBookingModal(ids);
+        });
+
+        $(document).on('submit', '#deleteBookingForm', function (e) {
             e.preventDefault();
-
-            const id = $('#no_show_booking_id').val();
-            const reason = $('#no_show_reason').val().trim();
-
-            if (!reason) {
-                alert('Please enter a reason.');
-                $('#no_show_reason').focus();
+            const remark = $('#delete_booking_remark').val().trim();
+            if (!remark) {
+                alert('Please enter a deletion remark.');
+                $('#delete_booking_remark').trigger('focus');
                 return;
             }
 
             $.ajax({
-                url: 'assets/includes/mark-no-show.php',
+                url: 'assets/includes/delete-reservation.php',
                 type: 'POST',
                 dataType: 'json',
-                data: {
-                    id: id,
-                    reason: reason
-                },
+                data: { ids: reservationIdsToDelete, remark: remark },
                 success: function (res) {
                     if (res.success) {
-                        bootstrap.Modal.getInstance(document.getElementById('noShowModal')).hide();
+                        bootstrap.Modal.getInstance(document.getElementById('deleteBookingModal')).hide();
                         location.reload();
                     } else {
-                        alert(res.message || 'Failed to mark as no show.');
+                        alert(res.message || 'Failed to delete reservation.');
                     }
                 },
-                error: function () {
-                    alert('Server error while marking as no show.');
+                error: function (xhr) {
+                    const message = xhr.responseJSON && xhr.responseJSON.message;
+                    alert(message || 'Server error while deleting reservation.');
                 }
             });
         });
@@ -605,6 +696,46 @@
             // Recalculate when inputs change
             $('#start-date, #end-date, .extra-service').on('change', calculateTotal);
 
+        });
+    </script>
+
+    <script>
+        $(document).on('click', '.no-show-btn', function () {
+            $('#no_show_booking_id').val($(this).data('id'));
+            $('#no_show_reference').val($(this).data('reference'));
+            $('#no_show_reason').val('');
+
+            bootstrap.Modal.getOrCreateInstance(document.getElementById('noShowModal')).show();
+        });
+
+        $(document).on('submit', '#noShowForm', function (e) {
+            e.preventDefault();
+
+            const id = $('#no_show_booking_id').val();
+            const reason = $('#no_show_reason').val().trim();
+            if (!reason) {
+                alert('Please enter a reason.');
+                $('#no_show_reason').focus();
+                return;
+            }
+
+            $.ajax({
+                url: 'assets/includes/mark-no-show.php',
+                type: 'POST',
+                dataType: 'json',
+                data: { id, reason },
+                success: function (res) {
+                    if (res.success) {
+                        bootstrap.Modal.getInstance(document.getElementById('noShowModal')).hide();
+                        location.reload();
+                    } else {
+                        alert(res.message || 'Failed to mark as no show.');
+                    }
+                },
+                error: function () {
+                    alert('Server error while marking as no show.');
+                }
+            });
         });
     </script>
 

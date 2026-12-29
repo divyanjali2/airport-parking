@@ -65,3 +65,27 @@ form input[type=submit] {
 #homePage #booking-modal #promo-savings .promo-shuttle-warning {
   color: #06478d;
 }
+
+#homePage #booking-modal #pay-now-terms,
+#homePage #booking-modal #pay-now-terms * {
+  color: #dc3545;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+#homePage #booking-modal .vehicle-fields-column {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 8px;
+  min-width: 0;
+  align-items: start;
+}
+#homePage #booking-modal .vehicle-fields-column .form-group {
+  min-width: 0;
+}
+#homePage #booking-modal .vehicle-fields-column input,
+#homePage #booking-modal .vehicle-fields-column select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}

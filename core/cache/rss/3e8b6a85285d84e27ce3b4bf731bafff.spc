@@ -1,12 +1,13 @@
 a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
   
-";s:7:"attribs";a:1:{s:0:"";a:1:{s:7:"version";s:3:"2.0";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:1:{s:0:"";a:1:{s:7:"channel";a:1:{i:0;a:6:{s:4:"data";s:262:"
+";s:7:"attribs";a:1:{s:0:"";a:1:{s:7:"version";s:3:"2.0";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:1:{s:0:"";a:1:{s:7:"channel";a:1:{i:0;a:6:{s:4:"data";s:265:"
+    
+    
     
     
     
     
       
-      
         
         
         
@@ -32,7 +33,7 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
         
         
         
-  ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:2:{s:0:"";a:5:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:30:"Announcements - MODX Community";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:44:"https://community.modx.com/c/announcements/5";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:85:"Topics in the 'Announcements' category Important announcements by the MODX core team.";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"lastBuildDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Sun, 17 May 2026 04:00:32 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"item";a:25:{i:0;a:6:{s:4:"data";s:130:"
+  ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:2:{s:0:"";a:5:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:30:"Announcements - MODX Community";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:44:"https://community.modx.com/c/announcements/5";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:85:"Topics in the 'Announcements' category Important announcements by the MODX core team.";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"lastBuildDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Thu, 19 Nov 2026 00:06:47 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"item";a:25:{i:0;a:6:{s:4:"data";s:130:"
           
           
           
@@ -44,13 +45,591 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
           
           
           
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:18:"MODX.com went down";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:23:"MODX.com Status Updates";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:330:"
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:32:"Emergency Reboot of WDC Platform";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:25:"MODX Cloud Status Updates";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:603:"
+            <p>MODX engineers are performing emergency maintenance on the WDC platform requiring a reboot in order to protect against a just released zero-day vulnerability. We expect downtime to last no more than 30-minutes.</p>
+<hr>
+<small>This is a companion discussion topic for the original entry at <a href="https://status.modxcloud.com/incident/1129565">https://status.modxcloud.com/incident/1129565</a></small>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/emergency-reboot-of-wdc-platform/9345">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:66:"https://community.modx.com/t/emergency-reboot-of-wdc-platform/9345";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Thu, 19 Nov 2026 00:06:47 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9345";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:32:"Emergency Reboot of WDC Platform";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:70:"https://community.modx.com/t/emergency-reboot-of-wdc-platform/9345.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:1;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:40:"MODX Gallery Extra Remote Code Execution";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:16:"Security Notices";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:6588:"
+            <h2><a name="p-37101-security-advisory-gallery-extra-1" class="anchor" href="https://community.modx.com#p-37101-security-advisory-gallery-extra-1" aria-label="Heading link"></a>Security Advisory: Gallery Extra</h2>
+<h3><a name="p-37101-overview-2" class="anchor" href="https://community.modx.com#p-37101-overview-2" aria-label="Heading link"></a>Overview</h3>
+<ul>
+<li><strong>Project:</strong> Gallery Extra</li>
+<li><strong>CVE ID:</strong> To be assigned</li>
+<li><strong>Affected versions:</strong> All versions up to and including 2.0.4</li>
+<li><strong>Fixed version:</strong> 2.0.5</li>
+<li><strong>Release date:</strong> November 16, 2026</li>
+<li><strong>Severity:</strong> Critical</li>
+<li><strong>CVSS v3.1 score:</strong> 9.8 (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H)</li>
+<li><strong>Weakness:</strong> CWE-434 Unrestricted Upload of File with Dangerous Type</li>
+</ul>
+<h3><a name="p-37101-summary-3" class="anchor" href="https://community.modx.com#p-37101-summary-3" aria-label="Heading link"></a>Summary</h3>
+<p>Gallery 2.0.5 fixes a vulnerability that lets an unauthenticated remote visitor run code on the server. This has been exploited on at least one live site. Update now.</p>
+<h3><a name="p-37101-vulnerability-details-4" class="anchor" href="https://community.modx.com#p-37101-vulnerability-details-4" aria-label="Heading link"></a>Vulnerability Details</h3>
+<div class="md-table">
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Type</th>
+<th>Severity</th>
+<th>CVSS v3.1</th>
+<th>CVE ID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Remote code execution via unrestricted file upload</td>
+<td>Critical</td>
+<td>9.8</td>
+<td>To be assigned</td>
+</tr>
+</tbody>
+</table>
+</div><h4><a name="p-37101-description-5" class="anchor" href="https://community.modx.com#p-37101-description-5" aria-label="Heading link"></a>Description</h4>
+<p>Insufficient input validation lets an unauthenticated visitor run code on the server. This can lead to full compromise of the web server account.</p>
+<h3><a name="p-37101-affected-systems-6" class="anchor" href="https://community.modx.com#p-37101-affected-systems-6" aria-label="Heading link"></a>Affected Systems</h3>
+<p>Any MODX Revolution installation running Gallery 2.0.4 or earlier is affected, including all 1.x releases. How severe the impact is depends on server configuration, so treat every installation as vulnerable until upgraded.</p>
+<h3><a name="p-37101-mitigation-7" class="anchor" href="https://community.modx.com#p-37101-mitigation-7" aria-label="Heading link"></a>Mitigation</h3>
+<ul>
+<li><strong>Recommended action:</strong> Upgrade to Gallery 2.0.5 or later through the MODX Extras Installer right away.</li>
+<li><strong>If you can’t upgrade immediately:</strong> Uninstall Gallery until you can.</li>
+<li><strong>MODX Cloud customers:</strong> A virtual patch is in place across MODX Cloud that blocks this attack, so your sites are protected until you can upgrade. Please still upgrade to 2.0.5 as soon as you can.</li>
+<li><strong>After upgrading:</strong> Empty <code>assets/components/gallery/cache/</code>. Thumbnails regenerate on demand. The upgrade does not remove files an attacker may already have placed.</li>
+<li><strong>Check for signs of compromise:</strong>
+<ul>
+<li>Any <code>.php</code> file, or any file you don’t recognize as a thumbnail, in <code>assets/components/gallery/cache/</code></li>
+<li>Any request for a <code>.php</code> file under <code>/assets/components/gallery/cache/</code></li>
+<li>The user agent <code>msl_drop</code> or the address <code>144.31.108.125</code> in your access logs</li>
+</ul>
+</li>
+<li><strong>If you find anything suspicious:</strong> Treat the site as compromised. Restore from a backup made before the compromise if you can, check the rest of the site for other web shells, and rotate your database credentials and manager user passwords.</li>
+</ul>
+<h4><a name="p-37101-defence-in-depth-8" class="anchor" href="https://community.modx.com#p-37101-defence-in-depth-8" aria-label="Heading link"></a>Defence in depth</h4>
+<p>These steps don’t replace the upgrade, but they block this type of attack.</p>
+<p>Stop PHP from running in Gallery’s cache directory. On nginx, add this before your main PHP <code>location</code> block:</p>
+<pre data-code-wrap="nginx"><code class="lang-nginx">location ~* ^/assets/components/gallery/cache/.*\.(php|phtml|phar)$ {
+    deny all;
+}
+</code></pre>
+<p>On Apache, add an <code>.htaccess</code> file to <code>assets/components/gallery/cache/</code>:</p>
+<pre data-code-wrap="apache"><code class="lang-apache">&lt;FilesMatch "\.(php|phtml|phar)$"&gt;
+    Require all denied
+&lt;/FilesMatch&gt;
+</code></pre>
+<p>If you manage the server, use a restrictive ImageMagick security policy (<code>policy.xml</code>) that disables formats your sites don’t need.</p>
+<h3><a name="p-37101-credits-9" class="anchor" href="https://community.modx.com#p-37101-credits-9" aria-label="Heading link"></a>Credits</h3>
+<ul>
+<li><strong>Discovery:</strong> Thomas Jakobi</li>
+<li><strong>Resolution:</strong> Thomas Jakobi</li>
+<li><strong>Release:</strong> Mat Dave Jones</li>
+<li><strong>Coordination:</strong> MODX Security Team</li>
+</ul>
+<h3><a name="p-37101-timeline-10" class="anchor" href="https://community.modx.com#p-37101-timeline-10" aria-label="Heading link"></a>Timeline</h3>
+<ul>
+<li><strong>Exploited in the wild:</strong> November 3, 2026</li>
+<li><strong>Reported to MODX:</strong> November 4, 2026</li>
+<li><strong>Fix developed:</strong> November 12, 2026</li>
+<li><strong>Fix released:</strong> November 16, 2026</li>
+<li><strong>Publicly disclosed:</strong> November 16, 2026</li>
+</ul>
+<h3><a name="p-37101-references-11" class="anchor" href="https://community.modx.com#p-37101-references-11" aria-label="Heading link"></a>References</h3>
+<ul>
+<li>MODX Security Team: <a href="mailto:revo-security@modx.com">revo-security@modx.com</a></li>
+<li>Fixed version: <a href="https://extras.modx.com/package/gallery">Gallery 2.0.5 on the MODX Extras site</a></li>
+<li>Source: <a href="https://github.com/modxcms/Gallery">modxcms/Gallery on GitHub</a></li>
+</ul>
+<h3><a name="p-37101-revision-history-12" class="anchor" href="https://community.modx.com#p-37101-revision-history-12" aria-label="Heading link"></a>Revision History</h3>
+<ul>
+<li><strong>November 16, 2026:</strong> Initial advisory published.</li>
+</ul>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/modx-gallery-extra-remote-code-execution/9341">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:74:"https://community.modx.com/t/modx-gallery-extra-remote-code-execution/9341";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Tue, 17 Nov 2026 14:21:51 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9341";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:40:"MODX Gallery Extra Remote Code Execution";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:78:"https://community.modx.com/t/modx-gallery-extra-remote-code-execution/9341.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:2;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:56:"MODXpo 2027 is April 22–23 in Leeuwarden. Come join us";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:13:"Announcements";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:2689:"
+            <p>Hi everyone,</p>
+<p>MODXpo is back after five years. It takes place April 22–23, 2027 in Leeuwarden, the Netherlands. Mark Hamstra of modmore is hosting and organizing it.</p>
+<p>I’d like to see as many of you there as possible, in person or online. Whether you build sites, maintain Extras, contribute to core or are still finding your way with MODX, there’s a place for you.</p>
+<ul>
+<li><strong>Thursday, April 22.</strong> Conference day with talks and lightning talks about real projects and practical AI. modmore will also release ContentBlocks 2.0.</li>
+<li><strong>Friday, April 23.</strong> Hackathon day. Work side by side on core, the manager UI, Extras and the future of MODX.</li>
+</ul>
+<p>Tickets go on sale December 1 for in-person and online attendance.</p>
+<p>Ways to take part:</p>
+<ul>
+<li>Attend in person or online</li>
+<li>Speak, with a talk or a lightning talk</li>
+<li>Sponsor, which helps bring ticket prices down</li>
+<li>Volunteer to help on the day</li>
+</ul>
+<p>For speaking, sponsoring or volunteering, email <a href="mailto:mark@modmore.com">mark@modmore.com</a>.</p>
+<p>Venue, schedule, lodging and sponsor information are here:</p><aside class="onebox allowlistedgeneric" data-onebox-src="https://modmore.com/modxpo-2027/">
+  <header class="source">
+      <img src="//modx-community.s3.dualstack.us-east-1.amazonaws.com/original/2X/f/f2f50def718bbbe9db9862c43bc2511e218b4ed6.png" class="site-icon" alt="" data-dominant-color="517198" width="180" height="180">
+
+      <a href="https://modmore.com/modxpo-2027/" target="_blank" rel="noopener">modmore</a>
+  </header>
+
+  <article class="onebox-body">
+    <div class="aspect-image" style="--aspect-ratio:690/361;"><img src="//modx-community.s3.dualstack.us-east-1.amazonaws.com/optimized/2X/8/8afd91888851bd9cb6bc6cc5e4720db7b01d4d20_2_690x361.jpeg" class="thumbnail" alt="" data-dominant-color="9F8E7D" width="690" height="361"></div>
+
+<h3><a href="https://modmore.com/modxpo-2027/" target="_blank" rel="noopener">MODXpo 2027 &amp; ContentBlocks 2 Launch</a></h3>
+
+  <p>modmore invites you to Leeuwarden (NL) for the first MODXpo in a while! Enjoy talks from community experts, good conversations over good food, and a hack-a-thon to work on the next big era, together.</p>
+
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<p>If you’re planning to go, or have an idea for a talk or a hackathon topic, reply below.</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/modxpo-2027-is-april-22-23-in-leeuwarden-come-join-us/9315">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:87:"https://community.modx.com/t/modxpo-2027-is-april-22-23-in-leeuwarden-come-join-us/9315";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Tue, 27 Oct 2026 16:53:55 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9315";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:56:"MODXpo 2027 is April 22–23 in Leeuwarden. Come join us";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:91:"https://community.modx.com/t/modxpo-2027-is-april-22-23-in-leeuwarden-come-join-us/9315.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:3;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:49:"Critical PHP Vulnerabilities: Upgrade Immediately";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:16:"Security Notices";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:2815:"
+            <p>On <strong>October 21, 2026</strong>, PHP released security updates for two critical vulnerabilities, commonly called <strong>PHP2Shell</strong>. These could allow an attacker to run malicious code on an unpatched server without logging in.</p>
+<p><strong>These vulnerabilities affect PHP, the software that runs MODX and many other website platforms. Updating MODX alone will not fix them.</strong></p>
+<h2><a name="p-36973-what-you-need-to-do-1" class="anchor" href="https://community.modx.com#p-36973-what-you-need-to-do-1" aria-label="Heading link"></a>What you need to do</h2>
+<p><strong>If your site is hosted in MODX Cloud:</strong> We have patched every PHP version across MODX Cloud. <strong>No immediate action is required for these vulnerabilities,</strong> though we strongly recommend updating to the latest PHP version available in your MODX Cloud Dashboard after testing your site for compatibility.</p>
+<p><strong>If your site is hosted elsewhere:</strong> Contact your hosting provider or server administrator immediately. Ask them to confirm that your server has received patches for <strong>CVE-2026-109618</strong> and <strong>CVE-2026-109619</strong>, and that the updated PHP processes have been restarted.</p>
+<p>PHP’s official fixed releases are <strong>8.2.35, 8.3.36, 8.4.27,</strong> and <strong>8.5.12</strong>. Some hosting providers supply equivalent security patches through their operating system or long-term support vendor, so the displayed version number may differ. For example, MODX Cloud also includes patched versions for PHP 7.4, 8.0, and 8.1 from our long-term support partner.</p>
+<p>Security services such as Cloudflare or Sucuri may reduce exposure, but they do not replace patching PHP.</p>
+<h2><a name="p-36973-keep-your-site-and-servers-current-2" class="anchor" href="https://community.modx.com#p-36973-keep-your-site-and-servers-current-2" aria-label="Heading link"></a>Keep your site and servers current</h2>
+<p>As AI helps researchers and attackers discover vulnerabilities faster, ongoing maintenance matters more than ever. Regularly update MODX, Extras, PHP, and server software, and apply critical security patches promptly. Use supported versions and test compatibility when upgrading.</p>
+<p><strong>Unsure what to do for your site?</strong> Email <a href="mailto:support@modxcloud.com">support@modxcloud.com</a> to open a support ticket. We can help you understand the next steps.</p>
+<p><a href="https://www.php.net/archive/2026.php#2026-10-21-5">Read the official PHP security advisory</a>.</p>
+<pre><code class="lang-auto"></code></pre>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/critical-php-vulnerabilities-upgrade-immediately/9312">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:82:"https://community.modx.com/t/critical-php-vulnerabilities-upgrade-immediately/9312";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 21 Oct 2026 21:23:36 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9312";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:49:"Critical PHP Vulnerabilities: Upgrade Immediately";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:86:"https://community.modx.com/t/critical-php-vulnerabilities-upgrade-immediately/9312.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:7:"rthrash";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:4;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:73:"Maintenance: PHP security vulnerabilities (PHP2Shell)—MODX Cloud Status";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:25:"MODX Cloud Status Updates";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:482:"
+            <p><strong>Last updated:</strong> October 21, 2026</p>
+<hr>
+<small>This is a companion discussion topic for the original entry at <a href="https://status.modxcloud.com/maintenance/1097512">https://status.modxcloud.com/maintenance/1097512</a></small>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/maintenance-php-security-vulnerabilities-php2shell-modx-cloud-status/9310">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:102:"https://community.modx.com/t/maintenance-php-security-vulnerabilities-php2shell-modx-cloud-status/9310";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 21 Oct 2026 15:48:37 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9310";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:73:"Maintenance: PHP security vulnerabilities (PHP2Shell)—MODX Cloud Status";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:106:"https://community.modx.com/t/maintenance-php-security-vulnerabilities-php2shell-modx-cloud-status/9310.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:5;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:35:"Maintenance: Dashboard PHP Upgrades";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:25:"MODX Cloud Status Updates";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:466:"
+            <p>Dashboard is currently unavailable pending critical PHP upgrades.</p>
+<hr>
+<small>This is a companion discussion topic for the original entry at <a href="https://status.modxcloud.com/maintenance/1096481">https://status.modxcloud.com/maintenance/1096481</a></small>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/maintenance-dashboard-php-upgrades/9308">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:68:"https://community.modx.com/t/maintenance-dashboard-php-upgrades/9308";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 21 Oct 2026 04:26:50 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9308";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:35:"Maintenance: Dashboard PHP Upgrades";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:72:"https://community.modx.com/t/maintenance-dashboard-php-upgrades/9308.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:6;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:59:"Precautionary security shutdown of the MODX Cloud Dashboard";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:25:"MODX Cloud Status Updates";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:567:"
+            <p>We are temporarily pausing access to the MODX Cloud Dashboard and API in response to PHP’s announcement of two critical security vulnerabilities.</p>
+<hr>
+<small>This is a companion discussion topic for the original entry at <a href="https://status.modxcloud.com/incident/1096445">https://status.modxcloud.com/incident/1096445</a></small>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/precautionary-security-shutdown-of-the-modx-cloud-dashboard/9307">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:93:"https://community.modx.com/t/precautionary-security-shutdown-of-the-modx-cloud-dashboard/9307";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 21 Oct 2026 03:22:11 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9307";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:59:"Precautionary security shutdown of the MODX Cloud Dashboard";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:97:"https://community.modx.com/t/precautionary-security-shutdown-of-the-modx-cloud-dashboard/9307.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:7;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:49:"MODX AjaxUpload Extra Remote Execution and Others";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:16:"Security Notices";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:5753:"
+            <h1><a name="p-36921-security-advisory-ajaxupload-extra-1" class="anchor" href="https://community.modx.com#p-36921-security-advisory-ajaxupload-extra-1" aria-label="Heading link"></a>Security Advisory: AjaxUpload Extra</h1>
+<h2><a name="p-36921-overview-2" class="anchor" href="https://community.modx.com#p-36921-overview-2" aria-label="Heading link"></a>Overview</h2>
+<ul>
+<li><strong>Project</strong>: <a href="https://extras.modx.com/package/ajaxupload2">AjaxUpload Extra</a></li>
+<li><strong>CVE IDs</strong>: CVE-2026-95237 (pending publication); three further IDs to be assigned</li>
+<li><strong>Affected Versions</strong>: 2.0.0 through 2.0.6</li>
+<li><strong>Fixed Version</strong>: <a href="https://extras.modx.com/package/ajaxupload2?version=2.1.0-pl">2.1.0</a></li>
+<li><strong>Release Date</strong>: 2026-10-05</li>
+<li><strong>Severity</strong>: Critical</li>
+<li><strong>Highest CVSS v3.1 Score</strong>: 9.8</li>
+</ul>
+<h2><a name="p-36921-summary-3" class="anchor" href="https://community.modx.com#p-36921-summary-3" aria-label="Heading link"></a>Summary</h2>
+<p>Four security vulnerabilities have been fixed in AjaxUpload 2.1.0. Two allow a remote visitor to run code on the server without logging in. All four are fixed by the same update.</p>
+<h2><a name="p-36921-vulnerability-details-4" class="anchor" href="https://community.modx.com#p-36921-vulnerability-details-4" aria-label="Heading link"></a>Vulnerability Details</h2>
+<div class="md-table">
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Type</th>
+<th>Severity</th>
+<th>CVSS v3.1</th>
+<th>Vector</th>
+<th>CVE ID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Remote Code Execution (unrestricted file upload)</td>
+<td>Critical</td>
+<td>9.8</td>
+<td>AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</td>
+<td><a href="https://www.cve.org/CVERecord?id=CVE-2026-95237">CVE-2026-95237</a> (pending)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Remote Code Execution (insufficient input validation)</td>
+<td>Critical</td>
+<td>9.8</td>
+<td>AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</td>
+<td>To be assigned</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Server-Side Request Forgery (SSRF)</td>
+<td>High</td>
+<td>7.5</td>
+<td>AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N</td>
+<td>To be assigned</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Arbitrary file deletion (path traversal)</td>
+<td>High</td>
+<td>7.5</td>
+<td>AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H</td>
+<td>To be assigned</td>
+</tr>
+</tbody>
+</table>
+</div><h3><a name="p-36921-description-5" class="anchor" href="https://community.modx.com#p-36921-description-5" aria-label="Heading link"></a>Description</h3>
+<p>Insufficient validation of user-supplied input in AjaxUpload allows an unauthenticated remote visitor to upload executable files, cause the server to send requests to addresses of the visitor’s choosing, or delete files on the server. Depending on the site, these issues can lead to full compromise of the web server account.</p>
+<h2><a name="p-36921-affected-systems-6" class="anchor" href="https://community.modx.com#p-36921-affected-systems-6" aria-label="Heading link"></a>Affected Systems</h2>
+<p>All MODX Revolution installations with AjaxUpload 2.0.6 or earlier installed. Not every issue applies to every configuration, but at least one applies to every installation. Treat every installation as affected until it is upgraded.</p>
+<h2><a name="p-36921-mitigation-7" class="anchor" href="https://community.modx.com#p-36921-mitigation-7" aria-label="Heading link"></a>Mitigation</h2>
+<p><strong>Update immediately</strong>: Upgrade <a href="https://extras.modx.com/package/ajaxupload2?version=2.1.0-pl">AjaxUpload to version 2.1.0</a> or later using the MODX Extras Installer.</p>
+<p>If you cannot upgrade right away, uninstall AjaxUpload until you can.</p>
+<p>Upgrading does not remove files an attacker may already have placed on your server. After upgrading:</p>
+<ul>
+<li>Check for unexpected files, particularly PHP files, in AjaxUpload’s cache directory and in any directory your forms upload to.</li>
+<li>Review web server logs for unusual requests to the AjaxUpload component.</li>
+<li>If you find anything suspicious, treat the site as compromised and rotate your database credentials.</li>
+</ul>
+<h2><a name="p-36921-credits-8" class="anchor" href="https://community.modx.com#p-36921-credits-8" aria-label="Heading link"></a>Credits</h2>
+<ul>
+<li><strong>Discovery</strong>: Sosecure; Grim The Ripper Team by SOSECURE Thailand; Mr. Warathap Ratsameekomon</li>
+<li><strong>Resolution</strong>: <a href="https://github.com/jako">Thomas Jakobi</a></li>
+<li><strong>Coordination</strong>: MODX Security Team</li>
+</ul>
+<h2><a name="p-36921-timeline-9" class="anchor" href="https://community.modx.com#p-36921-timeline-9" aria-label="Heading link"></a>Timeline</h2>
+<ul>
+<li><strong>Discovery Date</strong>: 2026-09-18</li>
+<li><strong>Fix Development</strong>: 2026-10-01</li>
+<li><strong>Public Disclosure</strong>: 2026-10-05</li>
+</ul>
+<h2><a name="p-36921-references-10" class="anchor" href="https://community.modx.com#p-36921-references-10" aria-label="Heading link"></a>References</h2>
+<ul>
+<li>MODX Security Team Contact: <a href="mailto:security@modx.com">security@modx.com</a></li>
+<li>Fixed Version Download: <a href="https://extras.modx.com/package/ajaxupload2?version=2.1.0-pl">AjaxUpload 2.1.0</a></li>
+</ul>
+<h2><a name="p-36921-revision-history-11" class="anchor" href="https://community.modx.com#p-36921-revision-history-11" aria-label="Heading link"></a>Revision History</h2>
+<ul>
+<li><strong>2026-10-05</strong>: Initial advisory publication</li>
+</ul>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/modx-ajaxupload-extra-remote-execution-and-others/9287">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:83:"https://community.modx.com/t/modx-ajaxupload-extra-remote-execution-and-others/9287";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Mon, 05 Oct 2026 14:36:22 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9287";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:49:"MODX AjaxUpload Extra Remote Execution and Others";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:87:"https://community.modx.com/t/modx-ajaxupload-extra-remote-execution-and-others/9287.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:8;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:72:"Maintenance: Scheduled Infrastructure Maintenance—Frankfurt Datacenter";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:25:"MODX Cloud Status Updates";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:618:"
+            <p>To continue improving the reliability of our infrastructure, we’ll be performing planned maintenance on one of our European hosting platforms during the following maintenance window:</p>
+<hr>
+<small>This is a companion discussion topic for the original entry at <a href="https://status.modxcloud.com/maintenance/986030">https://status.modxcloud.com/maintenance/986030</a></small>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/maintenance-scheduled-infrastructure-maintenance-frankfurt-datacenter/9269">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:103:"https://community.modx.com/t/maintenance-scheduled-infrastructure-maintenance-frankfurt-datacenter/9269";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Tue, 15 Sep 2026 13:51:33 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9269";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:72:"Maintenance: Scheduled Infrastructure Maintenance—Frankfurt Datacenter";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:107:"https://community.modx.com/t/maintenance-scheduled-infrastructure-maintenance-frankfurt-datacenter/9269.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:9;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.2.4 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:2193:"
+            <p>MODX Revolution 3.2.4 is <a href="https://modx.com/blog/revolution-3.2.4">out now</a>. This is a security patch addressing three issues affecting versions 3.0.0 through 3.2.3—setup configuration handling, access control on an administrative endpoint, and token generation for an authentication flow. While each depends on specific site conditions, we consider this upgrade mandatory.</p>
+<ul>
+<li><a href="https://modx.com/blog/revolution-3.2.4">Read the Complete Release Announcement</a></li>
+<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-3.2.4-pl">Download Revolution 3.2.4</a></li>
+<li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a Revo 3.2.4 Cloud</a></li>
+</ul>
+<h2><a name="p-36778-an-upgrade-note-1" class="anchor" href="https://community.modx.com#p-36778-an-upgrade-note-1" aria-label="Heading link"></a>An Upgrade Note</h2>
+<p>Current versions of MODX Revolution 3.x ship with GuzzleHttp in the core as a dependency. Some Extras have historically packaged or included GuzzleHttp, however, sites using such Extras will experience errors after upgrade due to the two incompatible versions of GuzzleHttp.</p>
+<h3><a name="p-36778-to-resolve-2" class="anchor" href="https://community.modx.com#p-36778-to-resolve-2" aria-label="Heading link"></a>To Resolve</h3>
+<p>The easiest way to resolve this is to access your server via SSH and remove the <code>vendor/guzzlehttp</code> directories found on the file system that live in any of the installed Extras. This may also be done by manually looking under the <code>core</code> directory for <code>guzzlehttp</code>. To search the server from the command line, please use the following to find the files:</p>
+<pre data-code-wrap="bash"><code class="lang-bash">find . -type d -name guzzlehttp
+</code></pre>
+<p>This should identify any location of that directory. You can ignore the <code>core/package</code> directories.  Delete any that aren’t in the <code>core/vendor</code> directory.</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/revolution-3-2-4-released/9237">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-3-2-4-released/9237";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 26 Aug 2026 19:53:25 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9237";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.2.4 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-3-2-4-released/9237.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:10;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:59:"Scheduled Infrastructure Maintenance—Frankfurt Datacenter";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:25:"MODX Cloud Status Updates";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:600:"
+            <p>To continue improving the reliability of our infrastructure, we’ll be performing planned maintenance on one of our European hosting platforms during the following maintenance window:</p>
+<hr>
+<small>This is a companion discussion topic for the original entry at <a href="https://status.modxcloud.com/incident/986030">https://status.modxcloud.com/incident/986030</a></small>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/scheduled-infrastructure-maintenance-frankfurt-datacenter/9214">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:91:"https://community.modx.com/t/scheduled-infrastructure-maintenance-frankfurt-datacenter/9214";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 29 Jul 2026 22:52:49 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9214";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:59:"Scheduled Infrastructure Maintenance—Frankfurt Datacenter";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:95:"https://community.modx.com/t/scheduled-infrastructure-maintenance-frankfurt-datacenter/9214.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:11;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:26:"Save Issues for MODX Sites";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:25:"MODX Cloud Status Updates";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:764:"
+            <p>We have been made aware that some customers are experiencing issues with saving Resources (documents) and Elements (Snippets, Plugins, Templates, etc.) in MODX sites in MODX Cloud.</p>
+<p>This issue is likely related to an important configuration change to our platorms. We are working to restore normal functionality.</p>
+<p>We’ll let you know when we’ve resolved the issue.</p>
+<hr>
+<small>This is a companion discussion topic for the original entry at <a href="https://status.modxcloud.com/incident/973525">https://status.modxcloud.com/incident/973525</a></small>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/save-issues-for-modx-sites/9205">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:60:"https://community.modx.com/t/save-issues-for-modx-sites/9205";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 22 Jul 2026 12:39:24 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9205";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:26:"Save Issues for MODX Sites";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:64:"https://community.modx.com/t/save-issues-for-modx-sites/9205.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:12;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:46:"MODX Revolution Input Validation Vulnerability";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:16:"Security Notices";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:5159:"
+            <h2><a name="p-36598-overview-1" class="anchor" href="https://community.modx.com#p-36598-overview-1" aria-label="Heading link"></a>Overview</h2>
+<ul>
+<li><strong>Project</strong>: MODX Revolution (core)</li>
+<li><strong>CVE ID</strong>: Pending</li>
+<li><strong>Affected Versions</strong>: All versions</li>
+<li><strong>Fixed Version</strong>: <a href="https://modx.com/download/other-versions?releaseKey=revolution-3.2.3-pl">3.2.3</a> and <a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.9-pl">2.8.9</a></li>
+<li><strong>Release Date</strong>: 2026-07-21</li>
+<li><strong>Severity</strong>: Pending—impact varies by site configuration. A formal CVSS score will be published with the full technical disclosure.</li>
+</ul>
+<h2><a name="p-36598-vulnerability-details-2" class="anchor" href="https://community.modx.com#p-36598-vulnerability-details-2" aria-label="Heading link"></a>Vulnerability Details</h2>
+<h3><a name="p-36598-type-3" class="anchor" href="https://community.modx.com#p-36598-type-3" aria-label="Heading link"></a>Type</h3>
+<p>Improper Input Validation, with potential escalation to Remote Code Execution</p>
+<h3><a name="p-36598-description-4" class="anchor" href="https://community.modx.com#p-36598-description-4" aria-label="Heading link"></a>Description</h3>
+<p>A vulnerability has been identified in MODX Revolution related to insufficient input validation. On its own, this can allow injection of arbitrary content into site templates. Depending on site-specific factors, impact can escalate further, up to and including remote code execution. The issue has been present for an extended period and was identified during an internal security review.</p>
+<p>We are withholding further technical detail—including attack vector, affected configuration criteria, and proof-of-concept information—until patch adoption is broad enough for fuller disclosure to be responsible. A follow-up advisory with complete technical details will be published at that time.</p>
+<h3><a name="p-36598-attack-vector-5" class="anchor" href="https://community.modx.com#p-36598-attack-vector-5" aria-label="Heading link"></a>Attack Vector</h3>
+<p>Not published in this preliminary advisory.</p>
+<h2><a name="p-36598-affected-systems-6" class="anchor" href="https://community.modx.com#p-36598-affected-systems-6" aria-label="Heading link"></a>Affected Systems</h2>
+<p>Some installations are affected more directly than others depending on configuration. We are not publishing the specific criteria at this time. All MODX Revolution installations on the 2.8.x and 3.x branches should upgrade regardless of known configuration, since exposure can’t be reliably self-assessed without the full technical detail.</p>
+<h2><a name="p-36598-mitigation-7" class="anchor" href="https://community.modx.com#p-36598-mitigation-7" aria-label="Heading link"></a>Mitigation</h2>
+<p><strong>Upgrade required</strong>: Upgrade to <a href="https://modx.com/download/other-versions?releaseKey=revolution-3.2.3-pl">3.2.3</a> or <a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.9-pl">2.8.9</a> as soon as possible.</p>
+<p>MODX Cloud customers: infrastructure-level mitigations have been applied. This reduces risk while you upgrade but doesn’t replace patching your site.</p>
+<h2><a name="p-36598-credits-8" class="anchor" href="https://community.modx.com#p-36598-credits-8" aria-label="Heading link"></a>Credits</h2>
+<ul>
+<li><strong>Discovery</strong>: <a href="https://github.com/Omeryl">Elizabeth Southwell (Omeryl)</a></li>
+<li><strong>Resolution</strong>: <a href="https://github.com/opengeek">Jason Coward (opengeek)</a></li>
+<li><strong>Coordination</strong>: MODX Security Team</li>
+</ul>
+<h2><a name="p-36598-timeline-9" class="anchor" href="https://community.modx.com#p-36598-timeline-9" aria-label="Heading link"></a>Timeline</h2>
+<ul>
+<li><strong>Discovery Date</strong>: 2026-07-20</li>
+<li><strong>Fix Development</strong>: 2026-07-21</li>
+<li><strong>Preliminary Disclosure</strong>: 2026-07-21</li>
+<li><strong>Full Technical Disclosure</strong>: To be announced</li>
+</ul>
+<h2><a name="p-36598-references-10" class="anchor" href="https://community.modx.com#p-36598-references-10" aria-label="Heading link"></a>References</h2>
+<ul>
+<li>MODX Security Team Contact: <a href="mailto:security@modx.com">security@modx.com</a></li>
+<li>Fixed Version Downloads: <a href="https://modx.com/download/other-versions?releaseKey=revolution-3.2.3-pl">Revolution 3.2.3</a>, <a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.9-pl">Revolution 2.8.9</a></li>
+</ul>
+<h2><a name="p-36598-revision-history-11" class="anchor" href="https://community.modx.com#p-36598-revision-history-11" aria-label="Heading link"></a>Revision History</h2>
+<ul>
+<li><strong>2026-07-21</strong>: Preliminary advisory published. Full technical disclosure to follow once patch adoption is sufficient.</li>
+</ul>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/modx-revolution-input-validation-vulnerability/9199">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:80:"https://community.modx.com/t/modx-revolution-input-validation-vulnerability/9199";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Tue, 21 Jul 2026 22:32:11 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9199";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:46:"MODX Revolution Input Validation Vulnerability";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:84:"https://community.modx.com/t/modx-revolution-input-validation-vulnerability/9199.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:13;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:35:"Revolution 3.2.3 and 2.8.9 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:13:"Announcements";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1040:"
+            <p>We’ve <a href="https://modx.com/blog/revolution-3.2.3-2.8.9">published MODX Revolution 3.2.3 and 2.8.9</a> to address a security vulnerability present in all currently supported versions. We’ve applied mitigations at the infrastructure level for MODX Cloud customers, but you should still upgrade your site—you may not know whether your own configuration is affected.<br>
+<strong>Important:</strong> Treat this as a priority upgrade regardless of your site’s setup.</p>
+<ul>
+<li><a href="https://modx.com/blog/revolution-3.2.3-2.8.9">Read the Complete Release Announcement</a></li>
+<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-3.2.3-pl">Download Revolution 3.2.3</a></li>
+<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.9-pl">Download Revolution 2.8.9</a></li>
+</ul>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/revolution-3-2-3-and-2-8-9-released/9198">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:69:"https://community.modx.com/t/revolution-3-2-3-and-2-8-9-released/9198";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Tue, 21 Jul 2026 22:08:11 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9198";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:35:"Revolution 3.2.3 and 2.8.9 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:73:"https://community.modx.com/t/revolution-3-2-3-and-2-8-9-released/9198.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:14;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:34:"Connectivity Issues For Some Users";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:25:"MODX Cloud Status Updates";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:624:"
+            <p>We have been alerted that some customer sites are not reachable from certain locations around the world. We’re investigating and have engaged our upstream provider for assistance. It appears to be network connectivity or routing.</p>
+<hr>
+<small>This is a companion discussion topic for the original entry at <a href="https://status.modxcloud.com/incident/962931">https://status.modxcloud.com/incident/962931</a></small>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/connectivity-issues-for-some-users/9190">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:68:"https://community.modx.com/t/connectivity-issues-for-some-users/9190";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Mon, 13 Jul 2026 20:40:40 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9190";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:34:"Connectivity Issues For Some Users";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:72:"https://community.modx.com/t/connectivity-issues-for-some-users/9190.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:15;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:26:"Revolution 3.2.2. Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:829:"
+            <p>MODX Revolution 3.2.2 is <a href="https://modx.com/blog/revolution-3.2.2">out now</a>. This one touches a wider range of areas than the last patch—resource handling, the Package Manager, the manager email template, and a pass at modernizing the JS behind the tree, elements, and resources panels.</p>
+<ul>
+<li><a href="https://modx.com/blog/revolution-3.2.2">Read the Complete Release Announcement</a></li>
+<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-3.2.2-pl">Download Revolution 3.2.2</a></li>
+<li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a Revo 3.2.2 Cloud</a></li>
+</ul>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/revolution-3-2-2-released/9197">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-3-2-2-released/9197";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Tue, 07 Jul 2026 03:00:00 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9197";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:26:"Revolution 3.2.2. Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-3-2-2-released/9197.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:16;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:31:"MODX Community Forums went down";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:23:"MODX.com Status Updates";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:343:"
             
 <hr>
 <small>This is a companion discussion topic for the original entry at <a href="https://status.modx.com/">https://status.modx.com/</a></small>
             <p><small>1 post - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/modx-com-went-down/9146">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:52:"https://community.modx.com/t/modx-com-went-down/9146";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Sun, 17 May 2026 04:00:32 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9146";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:18:"MODX.com went down";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:56:"https://community.modx.com/t/modx-com-went-down/9146.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:1;a:6:{s:4:"data";s:130:"
+            <p><a href="https://community.modx.com/t/modx-community-forums-went-down/9146">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:65:"https://community.modx.com/t/modx-community-forums-went-down/9146";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Sun, 17 May 2026 04:00:32 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9146";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:31:"MODX Community Forums went down";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:69:"https://community.modx.com/t/modx-community-forums-went-down/9146.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:17;a:6:{s:4:"data";s:130:"
           
           
           
@@ -62,7 +641,28 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
           
           
           
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.2.0 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1131:"
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.2.1 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:860:"
+            <p>We’re happy to <a href="https://modx.com/blog/revolution-3-2-1">announce MODX Revolution 3.2.1</a>, a patch release cleaning up a batch of bugs and warnings reported since 3.2.0. Package Manager fixes, cleanup of PHP deprecation warnings, and some housekeeping on the documentation and build tooling side round out the release.</p>
+<ul>
+<li><a href="https://modx.com/blog/revolution-3.2.1">Read the Complete Release Announcement</a></li>
+<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-3.2.1-pl">Download Revolution 3.2.1</a></li>
+<li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a Revo 3.2.1 Cloud</a></li>
+</ul>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://community.modx.com/t/revolution-3-2-1-released/9196">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-3-2-1-released/9196";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 13 May 2026 03:00:00 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-9196";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.2.1 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-3-2-1-released/9196.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:18;a:6:{s:4:"data";s:130:"
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.2.0 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1130:"
             <p>We’re thrilled to <a href="https://modx.com/blog/revolution-3.2">announce the latest release of MODX Revolution, 3.2</a>.</p>
 <p>This release brings stability improvements and refinements that enhance your content management workflow. From mobile-friendly manager updates to enhanced Template Variable rendering, improved security features to PHP 8.5 compatibility, version 3.2 represents our ongoing commitment to refining and polishing the MODX platform.</p>
 <p><strong>Important:</strong> This release requires PHP 8.1 or higher. Please verify your server meets this requirement before upgrading.</p>
@@ -71,9 +671,9 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
 <li><a href="https://modx.com/download/other-versions?releaseKey=revolution-3.2.0-pl">Download Revolution 3.2.0</a></li>
 <li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a Revo 3.2.0 Cloud</a></li>
 </ul>
-            <p><small>2 posts - 1 participant</small></p>
+            <p><small>1 post - 1 participant</small></p>
             <p><a href="https://community.modx.com/t/revolution-3-2-0-released/8983">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-3-2-0-released/8983";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 18 Feb 2026 15:10:51 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-8983";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.2.0 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-3-2-0-released/8983.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:2;a:6:{s:4:"data";s:130:"
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-3-2-0-released/8983";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 18 Feb 2026 15:10:51 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-8983";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.2.0 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-3-2-0-released/8983.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:19;a:6:{s:4:"data";s:130:"
           
           
           
@@ -85,7 +685,7 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
           
           
           
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:35:"Revolution 3.1.1 and modAI Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:13:"Announcements";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:2085:"
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:35:"Revolution 3.1.1 and modAI Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:13:"Announcements";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:2084:"
             <p>Happy February, MODXers! Today we’re announcing two important releases: <a href="https://modx.com/blog/revolution-3.1.1">the latest patch release of MODX Revolution, 3.1.1.</a> and <a href="https://modx.com/blog/generative-ai-content-for-modx-revolution-with-modai">the first comprehensive generative AI Extra for MODX Revolution 3</a>.</p>
 <p>Revo 3.1.1 brings a fresh collection of improvements to enhance system stability and user experience, and represents our ongoing commitment to refining and polishing the MODX platform.</p>
 <ul>
@@ -96,9 +696,9 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
 <p><strong>modAi</strong> also debuted this week, representing MODX’s foray into the brave new world of generative AI. What began as a simple proof of concept rapidly went through a “bit” of feature creep and turned into something truly powerful, useful, and—in the long history of all things MODX—highly configurable: <a href="https://extras.modx.com/package/modai" class="inline-onebox">modAI 0.9.0-beta | MODX</a></p>
 <p>TL;DR: <strong>modAI</strong> supports mixing and matching models (Claude, ChatGPT, Gemini, and custom AI gateways like Open WebUI), attaches to any text/textarea/image field in the Manager, and can have canned or freeform prompts to help you generate text, images, and alt tags faster than ever before. It also works with Image+ and SEO Suite, so you can finally nail crucial SEO content faster than ever before. All you need is an API key and a few good prompts.</p>
 <p>If you have yet to explore MODX Revolution 3.x, then these two releases are an awesome place to start.</p>
-            <p><small>2 posts - 1 participant</small></p>
+            <p><small>1 post - 1 participant</small></p>
             <p><a href="https://community.modx.com/t/revolution-3-1-1-and-modai-released/8345">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:69:"https://community.modx.com/t/revolution-3-1-1-and-modai-released/8345";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Fri, 21 Feb 2025 00:10:26 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-8345";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:35:"Revolution 3.1.1 and modAI Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:73:"https://community.modx.com/t/revolution-3-1-1-and-modai-released/8345.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:7:"rthrash";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:3;a:6:{s:4:"data";s:130:"
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:69:"https://community.modx.com/t/revolution-3-1-1-and-modai-released/8345";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Fri, 21 Feb 2025 00:10:26 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-8345";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:35:"Revolution 3.1.1 and modAI Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:73:"https://community.modx.com/t/revolution-3-1-1-and-modai-released/8345.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:7:"rthrash";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:20;a:6:{s:4:"data";s:130:"
           
           
           
@@ -110,7 +710,7 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
           
           
           
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.0.6 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1034:"
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.0.6 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1033:"
             <p>Happy December, folks! Today we’re <a href="https://modx.com/blog/revolution-3.0.6">announcing the latest patch release of MODX Revolution, 3.0.6.</a></p>
 <p>It brings a fresh collection of improvements to enhance system stability and user experience. From resolving the upgrade version display in the Manager to fixing thumbnail challenges with complex filenames, PHP 8.4 compatibility to updated Lexicons, version 3.0.6 represents our ongoing commitment to refining and polishing the MODX platform.</p>
 <ul>
@@ -118,9 +718,9 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
 <li><a href="https://modx.com/download/other-versions?releaseKey=revolution-3.0.6-pl">Download Revolution 3.0.6</a></li>
 <li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a Revo 3.0.6 Cloud</a></li>
 </ul>
-            <p><small>2 posts - 1 participant</small></p>
+            <p><small>1 post - 1 participant</small></p>
             <p><a href="https://community.modx.com/t/revolution-3-0-6-released/8210">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-3-0-6-released/8210";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Mon, 09 Dec 2024 20:48:27 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-8210";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.0.6 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-3-0-6-released/8210.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:4;a:6:{s:4:"data";s:130:"
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-3-0-6-released/8210";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Mon, 09 Dec 2024 20:48:27 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-8210";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.0.6 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-3-0-6-released/8210.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:21;a:6:{s:4:"data";s:130:"
           
           
           
@@ -132,7 +732,7 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
           
           
           
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:51:"MODX Login Extra PHP Object Injection Vulnerability";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:16:"Security Notices";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:5216:"
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:51:"MODX Login Extra PHP Object Injection Vulnerability";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:16:"Security Notices";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:5215:"
             <h2><a name="p-33100-overview-1" class="anchor" href="https://community.modx.com#p-33100-overview-1" aria-label="Heading link"></a>Overview</h2>
 <ul>
 <li><strong>Project</strong>: <a href="https://extras.modx.com/package/login">Login Extra</a></li>
@@ -194,9 +794,9 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
 <ul>
 <li><strong>2024-11-22</strong>: Initial advisory publication</li>
 </ul>
-            <p><small>2 posts - 1 participant</small></p>
+            <p><small>1 post - 1 participant</small></p>
             <p><a href="https://community.modx.com/t/modx-login-extra-php-object-injection-vulnerability/8174">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:85:"https://community.modx.com/t/modx-login-extra-php-object-injection-vulnerability/8174";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Fri, 22 Nov 2024 21:57:00 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-8174";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:51:"MODX Login Extra PHP Object Injection Vulnerability";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:89:"https://community.modx.com/t/modx-login-extra-php-object-injection-vulnerability/8174.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:5;a:6:{s:4:"data";s:130:"
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:85:"https://community.modx.com/t/modx-login-extra-php-object-injection-vulnerability/8174";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Fri, 22 Nov 2024 21:57:00 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-8174";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:51:"MODX Login Extra PHP Object Injection Vulnerability";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:89:"https://community.modx.com/t/modx-login-extra-php-object-injection-vulnerability/8174.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:22;a:6:{s:4:"data";s:130:"
           
           
           
@@ -208,7 +808,7 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
           
           
           
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 2.8.8 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1136:"
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 2.8.8 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1135:"
             <p>On Thursday, Nov 21, 2024, we released MODX Revolution 2.8.8. This patch release addresses critical compatibility and functionality challenges, including resolving issues with rendering user-entered values in editable listbox-multiple Template Variables and updating the search processor for content-based search.</p>
 <p>If your site is running the 2.x version of of MODX Revolution, this should be considered a must-<a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.8-pl">upgrade</a> release—especially to ensure your site remains compatible with recent PHP releases.</p>
 <ul>
@@ -216,9 +816,9 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
 <li><a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.8-pl">Download Revolution 2.8.8 </a></li>
 <li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a Revo 2.8.8 Cloud </a></li>
 </ul>
-            <p><small>2 posts - 1 participant</small></p>
+            <p><small>1 post - 1 participant</small></p>
             <p><a href="https://community.modx.com/t/revolution-2-8-8-released/8170">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-2-8-8-released/8170";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Thu, 21 Nov 2024 20:53:26 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-8170";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 2.8.8 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-2-8-8-released/8170.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:6;a:6:{s:4:"data";s:130:"
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-2-8-8-released/8170";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Thu, 21 Nov 2024 20:53:26 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-8170";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 2.8.8 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-2-8-8-released/8170.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:23;a:6:{s:4:"data";s:130:"
           
           
           
@@ -240,7 +840,7 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
 </ul>
             <p><small>1 post - 1 participant</small></p>
             <p><a href="https://community.modx.com/t/revolution-3-0-5-released/7700">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-3-0-5-released/7700";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Tue, 16 Apr 2024 20:47:23 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-7700";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.0.5 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-3-0-5-released/7700.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:7;a:6:{s:4:"data";s:130:"
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-3-0-5-released/7700";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Tue, 16 Apr 2024 20:47:23 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-7700";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.0.5 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-3-0-5-released/7700.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:24;a:6:{s:4:"data";s:130:"
           
           
           
@@ -252,7 +852,7 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
           
           
           
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 2.8.7 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1224:"
+        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 2.8.7 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1223:"
             <p>On April 9, 2024, we <a href="https://modx.com/blog/revolution-2.8.7">released MODX Revolution 2.8.7</a>. This patch release of Revo 2, addresses PHP compatibility—especially with image previews across PHP 7.4 and 8.x. In addition to the PHP-related updates, a few other good old fashioned bugs were purged. The end result is a lot smaller error log and a much improved UX that content editors can enjoy.</p>
 <p>If your site is running the 2.x version of of MODX Revolution, this should be considered a must-<a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.7-pl">upgrade</a> release—especially to ensure your site remains compatible with recent PHP releases.</p>
 <ul>
@@ -260,464 +860,6 @@ a:6:{s:5:"child";a:1:{s:0:"";a:1:{s:3:"rss";a:1:{i:0;a:6:{s:4:"data";s:4:"
 <li><a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.7-pl">Download Revolution 2.8.7 </a></li>
 <li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a Revo 2.8.7 Cloud </a></li>
 </ul>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/revolution-2-8-7-released/7699">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-2-8-7-released/7699";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Tue, 16 Apr 2024 20:41:20 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-7699";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 2.8.7 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-2-8-7-released/7699.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:8;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.0.4 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1012:"
-            <p>Today we released <a href="https://modx.com/blog/revolution-3.0.4">MODX Revolution 3.0.4</a>. <strong>All users of 3.0.3 and earlier are encouraged to <a href="https://modx.com/download/other-versions?releaseKey=revolution-3.0.4-pl">upgrade to this release</a>.</strong></p>
-<p>This release improves user and developer experience, augments security, cleans up many legacy code issues, updates key dependencies used in MODX Revolution, and resolves numerous minor bugs.</p>
-<ul>
-<li><a href="https://modx.com/blog/revolution-3.0.4">Read the Release Announcement</a></li>
-<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-3.0.4-pl">Download MODX Revolution 3.0.4</a></li>
-<li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a Revo 3.0.4 Website in MODX Cloud</a></li>
-</ul>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/revolution-3-0-4-released/7108">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-3-0-4-released/7108";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Tue, 03 Oct 2023 22:25:43 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-7108";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.0.4 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-3-0-4-released/7108.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:7:"rthrash";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:9;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 2.8.6 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1142:"
-            <p>On September 28, 2023, we released <a href="https://modx.com/blog/modx-revolution-2.8.6-released">MODX Revolution 2.8.6</a>. <strong>All users of 2.8.5 and earlier are encouraged to <a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.6-pl">upgrade to this release</a>.</strong></p>
-<p>If you’re a fan of safer websites, and fewer PHP errors and warnings with modern PHP, then this is a great release for you. It improves security, improves PHP 8.x compatibility, updates phpThumb and Smarty (key libraries used in MODX Revolution), and addresses various minor bug fixes.</p>
-<ul>
-<li><a href="https://modx.com/blog/modx-revolution-2.8.6-released">Read the Complete Release Announcement</a></li>
-<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.6-pl">Download Revolution 2.8.6</a></li>
-<li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a Revo 2.8.6 Cloud</a></li>
-</ul>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/revolution-2-8-6-released/7105">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-2-8-6-released/7105";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Mon, 02 Oct 2023 19:37:41 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-7105";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 2.8.6 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-2-8-6-released/7105.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:7:"rthrash";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:10;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"MODX.com Site Maintenance";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:13:"Announcements";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1356:"
-            <p>On Wednesday, April 26, 2023, starting at 10 AM US Eastern Time (14:00 UTC) we will perform maintenance on the <a href="http://modx.com">modx.com</a> systems that are part of the MODX Extras system. This operation requires we temporarily disable the following at <a href="http://MODX.com">MODX.com</a>:</p>
-<ul>
-<li>logins to the forum</li>
-<li>new user registrations</li>
-<li>submitting or editing Extras listings,</li>
-<li>changes to user profiles and passwords, and</li>
-<li>submitting Contributor License Agreements (CLA).</li>
-</ul>
-<p>We’re taking these steps to modernize the back-end systems, to improve performance and functionality, and to allow adding new features to Extras and the broader community user management infrastructure.</p>
-<p>This maintenance operation will not impact MODX Cloud or searching and downloading Extras in MODX installations.</p>
-<p>The maintenance window is estimated to be no longer than 6 hours. If you’d like to follow the progress of and be notified of the completion, you may wish to subscribe to the scheduled maintenance notice on our <a href="https://status.modx.com/details/08cb02e7faf2a">Status Page</a>.</p>
-            <p><small>6 posts - 2 participants</small></p>
-            <p><a href="https://community.modx.com/t/modx-com-site-maintenance/6662">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/modx-com-site-maintenance/6662";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Mon, 24 Apr 2023 20:46:55 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-6662";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"MODX.com Site Maintenance";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/modx-com-site-maintenance/6662.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:11;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"MODX.com Site Maintenance";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:13:"Announcements";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1324:"
-            <p>On Thursday, April 6, 2023, starting at 10 AM US Eastern Time (14:00 UTC) we will perform maintenance on the <a href="http://modx.com">modx.com</a> systems that are part of the MODX Extras system. This operation requires we temporarily disable the following at <a href="http://MODX.com">MODX.com</a>:</p>
-<ul>
-<li>new user registrations</li>
-<li>submitting or editing Extras listings,</li>
-<li>changes to user profiles and passwords, and</li>
-<li>submitting Contributor License Agreements (CLA).</li>
-</ul>
-<p>We’re taking these steps to modernize the back-end systems, to improve performance and functionality, and to allow adding new features to Extras and the broader community user management infrastructure.</p>
-<p>This maintenance operation will not impact MODX Cloud or searching and downloading Extras in MODX installations.</p>
-<p>The maintenance window is estimated to be no longer than 6 hours. If you’d like to follow the progress of and be notified of the completion, you may wish to subscribe to the scheduled maintenance notice on our <a href="https://status.modx.com/details/2d8b8ed8a54d0">Status Page</a>.</p>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/modx-com-site-maintenance/6608">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/modx-com-site-maintenance/6608";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 05 Apr 2023 12:44:13 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-6608";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"MODX.com Site Maintenance";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/modx-com-site-maintenance/6608.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:12;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 2.8.5 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1078:"
-            <p>Today we released the 5th patch of <a href="https://modx.com/blog/revolution-2.8.5">MODX Revolution 2.8</a>. Revolution 2.8.5 updates phpThumb, adds support to display WebP images in the Media Browser, and various minor bug fixes. <strong>All users of 2.8.4 and earlier should <a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.5-pl">upgrade to this release</a> if you are not ready to <a href="https://modx.com/download/other-versions?releaseKey=revolution-3.0.2-pl">upgrade to MODX Revolution 3.0</a> just yet.</strong></p>
-<ul>
-<li><a href="https://modx.com/blog/revolution-2.8.5">Read the Complete Release Announcement</a></li>
-<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.5-pl">Download Revolution 2.8.5</a></li>
-<li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a Revo 2.8.5 Cloud</a></li>
-</ul>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/revolution-2-8-5-released/6499">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-2-8-5-released/6499";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Tue, 07 Mar 2023 15:46:23 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-6499";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 2.8.5 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-2-8-5-released/6499.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:13;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.0.3 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1472:"
-            <p>Today we released Revolution 3.0.3. In this release we’ve fixed a number of bugs as well as updated some important dependency libraries. This will hopefully improve your experience working with and building in Revo. See the changelog in the official release announcement for specific bug fixes and additions.</p>
-<p><strong>An important reminder about upgrading to Revo 3</strong>: we strongly urge you to carefully read <a href="https://docs.modx.com/3.x/en/getting-started/upgrading-to-3.0">the upgrade guide</a> before making the leap—there are many significant changes under the hood and a few of your favorite Extras may not yet be fully compatible. <strong>You should test upgrades on a clone of your site, first, when upgrading from our older 2.x branch.</strong></p>
-<p>Before upgrading from Revo 2.x to 3.0.3, please review the <a href="https://docs.modx.com/3.x/en/getting-started/upgrading-to-3.0">upgrade guide</a>.</p>
-<ul>
-<li><a href="https://modx.com/blog/revolution-3.0.3">Read the Complete Revo 3.0.3 Release Announcement</a></li>
-<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-3.0.3-pl">Download Revo 3.0.3</a></li>
-<li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a new Revo 3.0.3 Cloud</a></li>
-</ul>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/revolution-3-0-3-released/6291">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-3-0-3-released/6291";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 18 Jan 2023 18:44:45 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-6291";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.0.3 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-3-0-3-released/6291.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:14;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.0.2 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1486:"
-            <p>MODX Revolution 3.0 has proven to be one of our best releases ever. In Revolution 3.0.2, some notable fixes and enhancements include enabling SVGs preview thumbnails for image TVs, adding support for WebP images in the Media Browser, and fixing various PHP compatibility issues and UX fixes for a number of views and inputs.</p>
-<p><strong>An important reminder about upgrading to Revo 3</strong>: we strongly urge you to carefully read <a href="https://docs.modx.com/3.x/en/getting-started/upgrading-to-3.0">the upgrade guide</a> before making the leap—there are many significant changes under the hood and a few of your favorite Extras may not yet be fully compatible. <strong>You should test upgrades on a clone of your site, first, when upgrading from our older 2.x branch.</strong></p>
-<p>Before upgrading from Revo 2.x to 3.0.2, please review the <a href="https://docs.modx.com/3.x/en/getting-started/upgrading-to-3.0">upgrade guide</a>.</p>
-<ul>
-<li><a href="https://modx.com/blog/revolution-3.0.2">Read the Complete Revo 3.0.2 Release Announcement</a></li>
-<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-3.0.2-pl">Download Revo 3.0.2</a></li>
-<li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a new Revo 3.0.2 Cloud</a></li>
-</ul>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/revolution-3-0-2-released/6075">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-3-0-2-released/6075";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Thu, 24 Nov 2022 15:32:19 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-6075";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 3.0.2 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-3-0-2-released/6075.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:15;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:44:"Save Big in Cloud with MODXpo Online Tickets";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:13:"Announcements";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1269:"
-            <p>MODXpo ’22 happens this Friday, July 8th, and you still have time to get online tickets for just €35 (about $36). With <a href="https://modmore.com/modxpo-2022/schedule-speakers/">an awesome lineup of speakers</a>, it’s one not to miss. For those in different time zones or with a conflict, you’ll have exclusive online access to replay the sessions for 30-days after the conference, so get your tickets today.</p>
-<p><a href="https://tickets.modmore.com/video-tickets/" class="onebox" target="_blank" rel="noopener">https://tickets.modmore.com/video-tickets/</a></p>
-<p>As an added bonus, we’re giving all in-person or online ticket purchasers 50% off a new MODX Cloud Base plan for a year, or for existing users, a free year of CDN/WAF for any site that doesn’t already have one … a savings of $180-240—so hurry and get your tickets while you can! <img src="https://community.modx.com/images/emoji/apple/money_mouth_face.png?v=12" title=":money_mouth_face:" class="emoji" alt=":money_mouth_face:" loading="lazy" width="20" height="20"></p>
             <p><small>1 post - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/save-big-in-cloud-with-modxpo-online-tickets/5543">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:78:"https://community.modx.com/t/save-big-in-cloud-with-modxpo-online-tickets/5543";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 06 Jul 2022 15:30:23 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-5543";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:44:"Save Big in Cloud with MODXpo Online Tickets";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:82:"https://community.modx.com/t/save-big-in-cloud-with-modxpo-online-tickets/5543.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:7:"rthrash";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:16;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:35:"Revolution 3.0.1 and 2.8.4 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:2552:"
-            <p>Today we’re delighted to announce two releases of MODX Revolution. The first patch of our month-old Revo 3, for those who’ve taken the leap, and the latest patch of Revo 2.</p>
-<h3><a name="p-20139-revo-301-1" class="anchor" href="https://community.modx.com#p-20139-revo-301-1" aria-label="Heading link"></a>Revo 3.0.1</h3>
-<p>While our initial release of <a href="https://modx.com/blog/modx-revolution-3.0.0">MODX Revolution 3.0</a> has proven to be one of our best releases ever, there were some areas that needed attention. With that in mind, our first patch release is here, just under a month after its initial debut.</p>
-<p>Before upgrading from Revo 2.x to 3.0.1, please review the <a href="https://docs.modx.com/3.x/en/getting-started/upgrading-to-3.0">upgrade guide</a>.</p>
-<ul>
-<li><a href="https://modx.com/blog/modx-revolution-3.0.1">Read the Complete Revo 3.0.1 Release Announcement</a></li>
-<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-3.0.1-pl">Download Revo 3.0.1</a></li>
-<li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a new Revo 3.0.1 Cloud</a></li>
-</ul>
-<h3><a name="p-20139-revo-284-2" class="anchor" href="https://community.modx.com#p-20139-revo-284-2" aria-label="Heading link"></a>Revo 2.8.4</h3>
-<p>This 2.8.4 release focuses on a few bugs, updates dependencies, and improves compatibility with newer versions of PHP. All users of the 2.8.3 and earlier should upgrade to this release if you are not ready to upgrade to MODX Revolution 3.0.1, just yet.</p>
-<ul>
-<li><a href="https://modx.com/blog/modx-revolution-2.8.4">Read the Complete Revo 2.8.4 Release Announcement</a></li>
-<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-2.8.4-pl">Download Revo 2.8.4</a></li>
-<li><a href="https://dashboard.modxcloud.com/dashboard/cloud/new">Create a new Revo 2.8.4 Cloud</a></li>
-</ul>
-<h3><a name="p-20139-need-help-upgrading-3" class="anchor" href="https://community.modx.com#p-20139-need-help-upgrading-3" aria-label="Heading link"></a>Need Help Upgrading?</h3>
-<p>If you’re not sure how to upgrade but would like to get your site onto the latest version of MODX Revolution, check out the <a href="https://modx.com/help">MODX Garage and Speed Shop</a> to contact the MODX team for expert assistance. We can advise you of your options.</p>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/revolution-3-0-1-and-2-8-4-released/5284">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:69:"https://community.modx.com/t/revolution-3-0-1-and-2-8-4-released/5284";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Thu, 28 Apr 2022 19:04:31 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-5284";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:35:"Revolution 3.0.1 and 2.8.4 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:73:"https://community.modx.com/t/revolution-3-0-1-and-2-8-4-released/5284.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:17;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:35:"MODX Revolution 3.0.0 Now Out! 🚀";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:2205:"
-            <p><strong>On behalf of the MODX Team, contributors and the entire worldwide community who build on and succeed with MODX Revolution, we’re proud to announce the official release of MODX Revolution 3.0.0-pl.</strong></p>
-<p>MODX Revolution is a major update that delivers a new Manager with big UX improvements, modernizes the codebase by adopting modern coding practices including leveraging Composer and provides the foundation for the next innovations in the CMS space.</p>
-<p></p><div class="lightbox-wrapper"><a class="lightbox" href="//modx-community.s3.dualstack.us-east-1.amazonaws.com/original/2X/5/5a351d841c9c58ff147b2b9c51bb23fdf565a22f.jpeg" data-download-href="/uploads/short-url/cS0LP1PPnNFm67yULkTip3AXxTh.jpeg?dl=1" title="modx-revolution-3-login-laptop"><img src="//modx-community.s3.dualstack.us-east-1.amazonaws.com/optimized/2X/5/5a351d841c9c58ff147b2b9c51bb23fdf565a22f_2_690x425.jpeg" alt="modx-revolution-3-login-laptop" data-base62-sha1="cS0LP1PPnNFm67yULkTip3AXxTh" width="690" height="425" srcset="//modx-community.s3.dualstack.us-east-1.amazonaws.com/optimized/2X/5/5a351d841c9c58ff147b2b9c51bb23fdf565a22f_2_690x425.jpeg, //modx-community.s3.dualstack.us-east-1.amazonaws.com/optimized/2X/5/5a351d841c9c58ff147b2b9c51bb23fdf565a22f_2_1035x637.jpeg 1.5x, //modx-community.s3.dualstack.us-east-1.amazonaws.com/optimized/2X/5/5a351d841c9c58ff147b2b9c51bb23fdf565a22f_2_1380x850.jpeg 2x" data-dominant-color="88898C"></a></div><p></p>
-<p>If you are a growing organization that wants the fastest, most secure, and most flexible platform for your online presence, then you need to look no further than MODX Revolution 3.0.</p>
-<ul>
-<li><a href="https://modx.com/blog/modx-revolution-3.0.0">Read the full release blog</a></li>
-<li><a href="https://docs.modx.com/3.x/en/getting-started/upgrading-to-3.0">Learn about upgrading to MODX Revolution 3.0</a></li>
-<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-3.0.0-pl">Download MODX Revolution 3.0</a></li>
-</ul>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/modx-revolution-3-0-0-now-out/5121">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:63:"https://community.modx.com/t/modx-revolution-3-0-0-now-out/5121";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 30 Mar 2022 17:37:24 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-5121";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:35:"MODX Revolution 3.0.0 Now Out! 🚀";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:67:"https://community.modx.com/t/modx-revolution-3-0-0-now-out/5121.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:18;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:51:"MODX Revolution 2.8.3 is Now Available for Download";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:4222:"
-            <p>MODX contributors and the integration team are proud to announce MODX Revolution 2.8.3. MODX Revolution 2.8.3 adds additional compatibility for PHP 8 and fixes a number of bugs and security issues.</p>
-<p><strong>Note: Sites that use rich text editors such as <em>TinyMCE RTE</em>, <em>TinyMCE Wrapper</em>, and similar will have issues with 2.8.2 related to the <em>media browser</em>. 2.8.3 provides resolution for these issues.</strong></p>
-<h2><a name="p-15151-highlights-1" class="anchor" href="https://community.modx.com#p-15151-highlights-1" aria-label="Heading link"></a>Highlights</h2>
-<p>You can get a full list of changes by reviewing the <a href="https://github.com/modxcms/revolution/blob/9f34bc936bcfa604d462a3f8b8fa3a36586b4395/core/docs/changelog.txt">changelog</a>, but below are some of the significant revisions in this release.</p>
-<h3><a name="p-15151-security-2" class="anchor" href="https://community.modx.com#p-15151-security-2" aria-label="Heading link"></a>Security</h3>
-<ul>
-<li>XSS issues reported by Solar Security (<span class="hashtag-raw">#15720</span>)</li>
-<li>Adjust filtering of placeholders and accessible options for <code>@SELECT</code> (<span class="hashtag-raw">#15714</span>)</li>
-<li>Pass auth token to Browser controller config (<span class="hashtag-raw">#15692</span>)</li>
-<li>Update to PHPMailer 6.4.1 (<span class="hashtag-raw">#15693</span>)</li>
-</ul>
-<h3><a name="p-15151-other-changes-3" class="anchor" href="https://community.modx.com#p-15151-other-changes-3" aria-label="Heading link"></a>Other Changes</h3>
-<ul>
-<li>Patch MagpieRSS for basic use in PHP 8 (<span class="hashtag-raw">#15721</span>)</li>
-<li>Avoid setting headers for modStaticResource when returning content (<span class="hashtag-raw">#15715</span>)</li>
-<li>Fix incorrect id format (<span class="hashtag-raw">#15709</span>)</li>
-<li>Fix filesize() calculation for static resources (<span class="hashtag-raw">#15697</span>)</li>
-<li>Return content from non-binary static resources (<span class="hashtag-raw">#15702</span>)</li>
-<li>Fix PHP 8 compatibility with phpThumb (<span class="hashtag-raw">#15706</span>)</li>
-<li>Fix PHP 8 warnings in modPhpThumb (<span class="hashtag-raw">#15705</span>)</li>
-<li>Fix PHPMailer version display (<span class="hashtag-raw">#15704</span>)</li>
-<li>PHP 8 compatibility (<span class="hashtag-raw">#15699</span>)</li>
-</ul>
-<h2><a name="p-15151-security-is-a-habit-4" class="anchor" href="https://community.modx.com#p-15151-security-is-a-habit-4" aria-label="Heading link"></a>Security is a Habit</h2>
-<p>Staying up-to-date with new releases is a good habit to keep your MODX-powered websites secure. The security issues addressed in this release are limited to users that have a valid login to access the MODX Manager. A couple of the issues allowed changes or access beyond limited Manager users’ permissions. As such <strong>we recommend you upgrade as soon as possible</strong>.</p>
-<h2><a name="p-15151-special-notes-on-upgrading-to-283-5" class="anchor" href="https://community.modx.com#p-15151-special-notes-on-upgrading-to-283-5" aria-label="Heading link"></a>Special Notes on Upgrading to 2.8.3</h2>
-<p>Some of the security improvements in 2.8.3 will affect certain site configurations. Read about these changes and how to make any appropriate adjustments when <a href="https://docs.modx.com/current/en/getting-started/maintenance/upgrading/2.8.2">upgrading to 2.8.3</a>.</p>
-<h2><a name="p-15151-it-takes-a-village-6" class="anchor" href="https://community.modx.com#p-15151-it-takes-a-village-6" aria-label="Heading link"></a>It Takes a Village…</h2>
-<p>The release would not be possible without the attention and effort of our community contributors including wfoojjaec, Jason Coward, Mark Hamstra, MODX Bot, Murray Wood, Ivan Bochkarev Ivan and many more.</p>
-<p><a href="https://modx.com/download">Download MODX Revolution 2.8.3</a><br>
-<a href="https://modx.com/content-management-framework#hosting">Try it in MODX Cloud</a></p>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/modx-revolution-2-8-3-is-now-available-for-download/4106">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:85:"https://community.modx.com/t/modx-revolution-2-8-3-is-now-available-for-download/4106";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Fri, 28 May 2021 19:11:15 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-4106";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:51:"MODX Revolution 2.8.3 is Now Available for Download";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:89:"https://community.modx.com/t/modx-revolution-2-8-3-is-now-available-for-download/4106.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:19;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:51:"MODX Revolution 2.8.2 is Now Available for Download";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:4191:"
-            <p>MODX contributors and the integration team are proud to announce MODX Revolution 2.8.2. MODX Revolution 2.8.2 adds compatibility for PHP 8 and fixes a number of bugs and security issues.</p>
-<p><strong>Note: Sites that use rich text editors such as TinyMCE RTE, TinyMCE Wrapper and similar will have issues with 2.8.2 related to the media browser. We’re integrating a fix and 2.8.3 will be available in the next week.</strong></p>
-<h2><a name="p-14652-highlights-1" class="anchor" href="https://community.modx.com#p-14652-highlights-1" aria-label="Heading link"></a>Highlights</h2>
-<p>You can get a full list of changes by reviewing the <a href="https://github.com/modxcms/revolution/blob/440488414a73fe16cc6cae31b52c9449ea41e558/core/docs/changelog.txt">changelog</a>, but below are some of the significant revisions in this release.</p>
-<h3><a name="p-14652-security-2" class="anchor" href="https://community.modx.com#p-14652-security-2" aria-label="Heading link"></a>Security</h3>
-<ul>
-<li>Prevent access to sensitive user data [<span class="hashtag-raw">#15678</span>]</li>
-<li>Add permissions to enforce access to specific resource types [<span class="hashtag-raw">#15655</span>]</li>
-<li>Flatten nested lexicon parameters by dot notation [<span class="hashtag-raw">#15490</span>]</li>
-<li>Restrict static resources to predefined path [<span class="hashtag-raw">#15656</span>]</li>
-<li>Prevent XSSI access to <code>MODx.config</code> by requiring auth token [<span class="hashtag-raw">#15644</span>]</li>
-</ul>
-<h3><a name="p-14652-other-changes-3" class="anchor" href="https://community.modx.com#p-14652-other-changes-3" aria-label="Heading link"></a>Other Changes</h3>
-<ul>
-<li>PHP 8 Compatibility [<span class="hashtag-raw">#15335</span>]</li>
-<li>Fix Plugin and Template name validation [<span class="hashtag-raw">#15349</span>]</li>
-<li>Support SameSite attribute in session cookies [<span class="hashtag-raw">#15666</span>]</li>
-<li>Fix bug with special chars in directory or file names [<span class="hashtag-raw">#15505</span>]</li>
-<li>Update PHPMailer to 6.4.0 [<span class="hashtag-raw">#15618</span>]</li>
-<li>Update xPDO to version 2.8.3-pl</li>
-<li>Update Smarty to 3.1.39 [<span class="hashtag-raw">#15566</span>]</li>
-</ul>
-<h2><a name="p-14652-security-is-a-habit-4" class="anchor" href="https://community.modx.com#p-14652-security-is-a-habit-4" aria-label="Heading link"></a>Security is a Habit</h2>
-<p>Staying up-to-date with new releases is a good habit to keep your MODX-powered websites secure. The security issues addressed in this release are limited to users that have a valid login to access the MODX Manager. A couple of the issues allowed changes or access beyond limited Manager users’ permissions. As such <strong>we recommend you upgrade as soon as possible</strong>.</p>
-<h2><a name="p-14652-special-notes-on-upgrading-to-282-5" class="anchor" href="https://community.modx.com#p-14652-special-notes-on-upgrading-to-282-5" aria-label="Heading link"></a>Special Notes on Upgrading to 2.8.2</h2>
-<p>Some of the security improvements in 2.8.2 will affect certain site configurations. Read about these changes and how to make any appropriate adjustments when <a href="https://docs.modx.com/current/en/getting-started/maintenance/upgrading/2.8.2">upgrading to 2.8.2</a>.</p>
-<h2><a name="p-14652-it-takes-a-village-6" class="anchor" href="https://community.modx.com#p-14652-it-takes-a-village-6" aria-label="Heading link"></a>It Takes a Village…</h2>
-<p>The release would not be possible without the attention and effort of our community contributors including Mark Hamstra, Jason Coward, Thomas Jakobi, Bochkarev Ivan, Ivan Klimchuk, Ruslan Aleev, Sergey Shlokov, Raffy, Bruno17, wfoojjaec, and many more.</p>
-<p><a href="https://bullpen.modx.com/download/other-versions?releaseKey=revolution-2.8.2-pl">Download MODX Revolution 2.8.2</a><br>
-<a href="https://modx.com/content-management-framework#hosting">Try it in MODX Cloud</a></p>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/modx-revolution-2-8-2-is-now-available-for-download/3978">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:85:"https://community.modx.com/t/modx-revolution-2-8-2-is-now-available-for-download/3978";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 28 Apr 2021 20:04:27 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-3978";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:51:"MODX Revolution 2.8.2 is Now Available for Download";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:89:"https://community.modx.com/t/modx-revolution-2-8-2-is-now-available-for-download/3978.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:20;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:74:"Calling All MODX Developers &amp; Extra Authors (or those that want to be)";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:13:"Announcements";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1680:"
-            <p><strong>Calling All MODX Developers &amp; Extra Authors (or those that want to be)</strong></p>
-<p>We’re pleased to announce the first <strong>virtual MODX Meetup</strong> on a subject that’s near and dear to MODX developers and Extra authors: creating packages to install via the MODX Extras Installer and to publish in the <a href="https://modx.com/extras/">MODX Extras Repo</a>.</p>
-<p>Brought to you by awesome MODXers at Springbok Agency, this live session is set for <a href="https://time.is/compare/1900_7_May_2020_in_Amsterdam/New_York/Chicago/San_Francisco/Sydney"> <strong>7th May at 19:00 (CEST)</strong> </a>. Joshua Lückers, MODX Core Integrator and Senior Developer at Springbok Agency, will demo a <strong>Step-by-Step Process on How to Create and Package an Extra</strong> (amongst other things). Read <a href="https://modx.amsterdam">more information on the sign-up page</a>.</p>
-<p><strong>Registration is required</strong> and attendance is limited to the first 100 to sign up. We look forward to seeing old friends and hope to see new faces as well <img src="https://community.modx.com/images/emoji/apple/grinning.png?v=12" title=":grinning:" class="emoji" alt=":grinning:" loading="lazy" width="20" height="20">.</p>
-<p>Access the <strong>sign-up page</strong> at the following URL: <a href="https://modx.amsterdam/"> <strong>https://modx.amsterdam</strong> </a>.</p>
-<p><strong>Keep safe and see you soon!</strong></p>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/calling-all-modx-developers-extra-authors-or-those-that-want-to-be/2584">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:100:"https://community.modx.com/t/calling-all-modx-developers-extra-authors-or-those-that-want-to-be/2584";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Mon, 27 Apr 2020 20:19:13 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-2584";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:70:"Calling All MODX Developers & Extra Authors (or those that want to be)";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:104:"https://community.modx.com/t/calling-all-modx-developers-extra-authors-or-those-that-want-to-be/2584.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:21;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:18:"We need your help!";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:13:"Announcements";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:1151:"
-            <p>Please share your feedback about MODX in a brief survey that should take about 10 minutes of time—unless you have lots to share.</p>
-<p>We hope the survey will accomplish three key things:</p>
-<ul>
-<li>Help us better describe the benefits of MODX to newcomers or people evaluating it in plain, non-expert language,</li>
-<li>Get feedback on key features that are missing or need improvement, and</li>
-<li>Understand the types of organizations that currently using MODX and how they do so.</li>
-</ul>
-<p>We’ll use your responses as we make updates to <a href="http://modx.com">modx.com</a> and spread the word about the creative freedom MODX brings. We’ll also take your product feedback into account for future releases.</p>
-<p>Your feedback is really important in helping shape the future of MODX. Thanks in advance for taking a few minutes to share your thoughts.</p>
-<p><a href="https://modx-research.typeform.com/to/LGCs20">Complete the Survey Now!</a></p>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/we-need-your-help/2220">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:51:"https://community.modx.com/t/we-need-your-help/2220";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 05 Feb 2020 21:33:40 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-2220";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:18:"We need your help!";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:55:"https://community.modx.com/t/we-need-your-help/2220.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:7:"matdave";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:22;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:37:"MODX Revolution 3.0.0-alpha2 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:13:"Announcements";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:4564:"
-            <p>We have released the second alpha of MODX Revolution 3.0.0. You can get it from our <a href="https://modx.com/download/prerelease">prerelease download page</a>, or if you have a MODX Cloud account, you can create an alpha2 instance to experiment with. The core team has been focusing on making sure we preserve as much backward compatibility as possible once we get to the beta releases. We appreciate all the input, including testing, bug reports, and pull requests we have gotten during the first alpha cycle.</p>
-<p>We look forward to seeing even more community participation as we progress to a final MODX 3 release.</p>
-<h2>Highlights</h2>
-<p>There are many great bug fixes and enhancements we incorporated since the previous alpha release. More notably, there are a few major changes that we made as a result of working to adapt extras to the new core.</p>
-<h3>Improved PSR-4 Support in xPDO</h3>
-<p>One significant change in xPDO 3 had to be incorporated to support custom namespaces in extras properly. Before alpha2, if you wanted to use PSR-4 namespaces MODX 3, you could not include the namespace prefix in the package name when using the setPackage or addPackage methods. If multiple packages in extras tried to follow similar conventions, they would end up with the same package name, effectively overwriting the existing package. By allowing the namespace prefix as a parameter to these methods, we can now calculate the path properly while allowing the entire namespace as the package name. Problem solved.</p>
-<p>We’ll have updated documentation on this soon.</p>
-<h3>Bootstrapping Component Namespaces</h3>
-<p>Another problem extras were facing while trying to follow the conventions of the new core was adding custom autoloading logic when they don’t have an xPDO model. After some brainstorming, John Peca and Jason Coward came up with the idea of looking for a bootstrap file for each component namespace. In this way, we can register autoloading and handle other component-specific initialization needs when loading MODX. This approach will effectively replace the need for extension packages and could also reduce the need for service classes.</p>
-<p>See the Bootstrapping Services section in the documentation covering <a href="https://docs.modx.com/3.x/en/extending-modx/namespaces">Namespaces</a> for more information.</p>
-<h3>Say Hello to Dependency Injection</h3>
-<p>Speaking of services, we also added a more capable dependency injection container for alpha2. For those that know what dependency injection is, we have included <a href="https://pimple.symfony.com/">Pimple</a>. This simple but effective DI container from Symfony does everything we need it to do while providing backward compatibility with accessing legacy MODX services as if they are just an array. Jason wrapped it with a simple PSR-11 implementation to meet our needs, and now we can utilize this container throughout the MODX core, as well as in custom xPDO models.</p>
-<p>Learn more about using the <a href="https://docs.modx.com/3.x/en/extending-modx/di-container">Dependency Injection Container</a> in the documentation.</p>
-<h3>Changes to the way legacy deprecated classes are loaded</h3>
-<p>The inclusion of the deprecated class aliases in the composer autoload caused several problems, so we refactored that slightly. Now it loads after the main modX class does, allowing us to make core initialization consistent across the board. Some additional legacy classes were added to the list of aliases, as well.</p>
-<h3>Removal of modAction and legacy controller support</h3>
-<p>Finally, we removed the long-deprecated modAction model along with legacy manager controller support. Dumping these paved the way to improve the loading of manager controllers overall. You can review the <a href="https://docs.modx.com/3.x/en/extending-modx/custom-manager-pages">Custom Manager Pages</a> documentation to learn more about these changes.</p>
-<h2>What’s Next for MODX 3.0.0</h2>
-<p>We are planning on just one additional alpha release cycle, and then the focus will be on locking down backward compatibility and features in preparation for a beta. As always, the more testing and other contributions we can get from the community during this process, the faster we can progress. MODX is a robust and flexible project, and, as they say, it takes a village.</p>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/modx-revolution-3-0-0-alpha2-released/2200">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:71:"https://community.modx.com/t/modx-revolution-3-0-0-alpha2-released/2200";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Fri, 31 Jan 2020 16:34:33 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-2200";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:37:"MODX Revolution 3.0.0-alpha2 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:75:"https://community.modx.com/t/modx-revolution-3-0-0-alpha2-released/2200.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:7:"matdave";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:23;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:30:"MODX Revolution 2.7.2 Released";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:8:"Releases";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:2195:"
-            <p>MODX contributors and the integration team are proud to announce the second patch release of MODX Revolution 2.7. MODX 2.7.2 features many bug fixes to improve the experience of working with all of the new features that 2.7 introduced.</p>
-<h2>Highlights</h2>
-<p>You can get a full list of changes by reviewing the <a href="https://github.com/modxcms/revolution/blob/2e6c61eeb0802be20fe9e0451b1e353777ba49a0/core/docs/changelog.txt">changelog</a>, but below are some of the significant revisions in this release.</p>
-<ul>
-<li>Update PHPMailer to 5.2.27 to address a small but potential vulnerability</li>
-<li>Upon setup completion, the <code>setup</code> directory is locked</li>
-<li>Updated phpThumb to a version that fixes images getting a black background color when converting an image with transparency to a format without alpha support</li>
-<li>The default RSS feed URLs <code>feed_modx_security</code> and <code>feed_modx_news</code> now use HTTPS</li>
-<li>Fix for thumbnails not rendering for media sources with spaces in URL’s</li>
-<li>Restore PHP 5.3 compatibility</li>
-</ul>
-<h2>Security is a Habit</h2>
-<p>Staying up-to-date with new releases is a good habit to keep your MODX-powered website as secure as possible. While no critical security issues appear in version 2.7.0, we recommend you upgrade as soon as possible.</p>
-<h2>It Takes a Village…</h2>
-<p>The release would not be possible without the attention and effort of our community contributors, including Jason Coward, Joshua Lückers, Thomas Jakobi, Ruslan Aleev, Bochkarev Ivan, Ivan Klimchuk, Mark Hamstra, Mina Gerges, Jake Scaltreto, Greg Crown, ian-emsens-sb, Serge Kudashev, Joshua Lückers, GulomovCreative, Intersel, ЕвгенийWebinmd, gregcrown, John Penny, nizart91, tolanych, and Roel Zeilstra.</p>
-<ul>
-<li><a href="https://modx.com/download/other-versions?releaseKey=revolution-2.7.12-pl">Download MODX Revolution 2.7.2</a></li>
-<li><a href="https://modxcloud.com/">Try it in MODX Cloud</a></li>
-</ul>
-            <p><small>2 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/modx-revolution-2-7-2-released/1586">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:64:"https://community.modx.com/t/modx-revolution-2-7-2-released/1586";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Thu, 26 Sep 2019 16:20:02 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-1586";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:30:"MODX Revolution 2.7.2 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:68:"https://community.modx.com/t/modx-revolution-2-7-2-released/1586.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}i:24;a:6:{s:4:"data";s:130:"
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-          
-        ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";s:5:"child";a:3:{s:0:"";a:7:{s:5:"title";a:1:{i:0;a:5:{s:4:"data";s:71:"Forum Maintenance (May 9th 2019 at 12AM Eastern Time GMT-4) (Completed)";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:8:"category";a:1:{i:0;a:5:{s:4:"data";s:13:"Announcements";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"description";a:1:{i:0;a:5:{s:4:"data";s:367:"
-            <p>We’re doing a short maintenance that will require some downtime for about 15 minutes tonight, May 9th 2019 at 12AM ET (GMT-4).</p>
-            <p><small>8 posts - 1 participant</small></p>
-            <p><a href="https://community.modx.com/t/forum-maintenance-may-9th-2019-at-12am-eastern-time-gmt-4-completed/768">Read full topic</a></p>
-          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:100:"https://community.modx.com/t/forum-maintenance-may-9th-2019-at-12am-eastern-time-gmt-4-completed/768";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Wed, 08 May 2019 20:11:39 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:28:"community.modx.com-topic-768";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:71:"Forum Maintenance (May 9th 2019 at 12AM Eastern Time GMT-4) (Completed)";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:104:"https://community.modx.com/t/forum-maintenance-may-9th-2019-at-12am-eastern-time-gmt-4-completed/768.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:9:"elizabeth";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}}}s:27:"http://www.w3.org/2005/Atom";a:1:{s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:0:"";s:7:"attribs";a:1:{s:0:"";a:3:{s:4:"href";s:48:"https://community.modx.com/c/announcements/5.rss";s:3:"rel";s:4:"self";s:4:"type";s:19:"application/rss+xml";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}}}}}}}}s:4:"type";i:128;s:7:"headers";a:19:{s:12:"content-type";s:23:"text/xml; charset=utf-8";s:4:"vary";s:46:"Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site";s:13:"last-modified";s:29:"Sun, 14 Jun 2026 06:12:20 GMT";s:13:"cache-control";s:46:"no-cache, no-store, max-age=0, must-revalidate";s:6:"pragma";s:8:"no-cache";s:7:"expires";s:29:"Mon, 01 Jan 1990 00:00:00 GMT";s:4:"date";s:29:"Fri, 26 Jun 2026 05:21:50 GMT";s:18:"permissions-policy";s:174:"ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*";s:26:"cross-origin-opener-policy";s:11:"same-origin";s:28:"cross-origin-resource-policy";s:9:"same-site";s:9:"accept-ch";s:192:"Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version";s:23:"content-security-policy";s:243:"require-trusted-types-for 'script';report-uri /_/RaichuFeedServer/cspreport, script-src 'report-sample' 'nonce-KQ3R6tTruIt3U8O0VEbf7Q' 'unsafe-inline';object-src 'none';base-uri 'self';report-uri /_/RaichuFeedServer/cspreport;worker-src 'self'";s:19:"reporting-endpoints";s:170:"default=/_/RaichuFeedServer/web-reports?context=eJzj4tDikmJw0ZBiEOLheDfjx0U2gQ3H_85iUrJMyi-MTyxNyczXLShNyskszkgtKtYFCuoWJWYmZ5TqpqWmphSnFpWlFsUbGRiZGZgZGesZGMcXGAAAhTMb8g";s:16:"content-encoding";s:4:"gzip";s:6:"server";s:3:"ESF";s:16:"x-xss-protection";s:1:"0";s:15:"x-frame-options";s:10:"SAMEORIGIN";s:22:"x-content-type-options";s:7:"nosniff";s:7:"alt-svc";s:42:"h3=:443; ma=2592000,h3-29=:443; ma=2592000";}s:5:"build";i:1776409562;s:21:"cache_expiration_time";i:1782455034;s:23:"__cache_expiration_time";i:1782455034;}
+            <p><a href="https://community.modx.com/t/revolution-2-8-7-released/7699">Read full topic</a></p>
+          ";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"link";a:1:{i:0;a:5:{s:4:"data";s:59:"https://community.modx.com/t/revolution-2-8-7-released/7699";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:7:"pubDate";a:1:{i:0;a:5:{s:4:"data";s:31:"Tue, 16 Apr 2024 20:41:20 +0000";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:4:"guid";a:1:{i:0;a:5:{s:4:"data";s:29:"community.modx.com-topic-7699";s:7:"attribs";a:1:{s:0:"";a:1:{s:11:"isPermaLink";s:5:"false";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:6:"source";a:1:{i:0;a:5:{s:4:"data";s:25:"Revolution 2.8.7 Released";s:7:"attribs";a:1:{s:0:"";a:1:{s:3:"url";s:63:"https://community.modx.com/t/revolution-2-8-7-released/7699.rss";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:32:"http://purl.org/dc/elements/1.1/";a:1:{s:7:"creator";a:1:{i:0;a:5:{s:4:"data";s:11:"smashingred";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}s:25:"http://www.discourse.org/";a:3:{s:11:"topicPinned";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:11:"topicClosed";a:1:{i:0;a:5:{s:4:"data";s:3:"Yes";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}s:13:"topicArchived";a:1:{i:0;a:5:{s:4:"data";s:2:"No";s:7:"attribs";a:0:{}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}}}s:27:"http://www.w3.org/2005/Atom";a:1:{s:4:"link";a:2:{i:0;a:5:{s:4:"data";s:0:"";s:7:"attribs";a:1:{s:0:"";a:3:{s:4:"href";s:48:"https://community.modx.com/c/announcements/5.rss";s:3:"rel";s:4:"self";s:4:"type";s:19:"application/rss+xml";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}i:1;a:5:{s:4:"data";s:0:"";s:7:"attribs";a:1:{s:0:"";a:3:{s:4:"href";s:47:"https://community.modx.com/c/announcements/5.md";s:3:"rel";s:9:"alternate";s:4:"type";s:13:"text/markdown";}}s:8:"xml_base";s:0:"";s:17:"xml_base_explicit";b:0;s:8:"xml_lang";s:0:"";}}}}}}}}}}}}s:4:"type";i:128;s:7:"headers";a:20:{s:12:"content-type";s:23:"text/xml; charset=utf-8";s:4:"vary";s:46:"Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site";s:13:"last-modified";s:28:"Mon, 7 Dec 2026 08:07:49 GMT";s:13:"cache-control";s:46:"no-cache, no-store, max-age=0, must-revalidate";s:6:"pragma";s:8:"no-cache";s:7:"expires";s:29:"Mon, 01 Jan 1990 00:00:00 GMT";s:4:"date";s:29:"Wed, 09 Dec 2026 07:14:08 GMT";s:9:"accept-ch";s:192:"Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version";s:18:"permissions-policy";s:174:"ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*";s:23:"content-security-policy";s:243:"script-src 'report-sample' 'nonce-4nm6rvzsDjjoRiMXCNlZQQ' 'unsafe-inline';object-src 'none';base-uri 'self';report-uri /_/RaichuFeedServer/cspreport;worker-src 'self', require-trusted-types-for 'script';report-uri /_/RaichuFeedServer/cspreport";s:28:"cross-origin-resource-policy";s:9:"same-site";s:26:"cross-origin-opener-policy";s:11:"same-origin";s:19:"reporting-endpoints";s:168:"default=/_/RaichuFeedServer/web-reports?context=eJzj4tDikmLw15BiEOLhOPD_8Q02gRerWq4xKVkm5RfGJ5amZObrFpQm5WQWZ6QWFesCBXWLEjOTM0p101JTU4pTi8pSi-KNDIzMDI0MzPUMjOMLDACLvxwF";s:15:"document-policy";s:39:"include-js-call-stacks-in-crash-reports";s:16:"content-encoding";s:4:"gzip";s:6:"server";s:3:"ESF";s:16:"x-xss-protection";s:1:"0";s:15:"x-frame-options";s:10:"SAMEORIGIN";s:22:"x-content-type-options";s:7:"nosniff";s:7:"alt-svc";s:42:"h3=:443; ma=2592000,h3-29=:443; ma=2592000";}s:5:"build";i:1776409562;s:21:"cache_expiration_time";i:1796799092;s:23:"__cache_expiration_time";i:1796799092;}

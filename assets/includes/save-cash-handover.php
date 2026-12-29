@@ -70,7 +70,7 @@ try {
             UPDATE reserved_slots
             SET
                 cash_handover_checkin = NOW(),
-                cash_handover_checkin_amount = COALESCE(total_price_final, total_price, 0),
+                cash_handover_checkin_amount = GREATEST(0, COALESCE(total_price_final, total_price, 0) - COALESCE((SELECT SUM(pp.amount) FROM payhere_payments pp WHERE pp.booking_id = reserved_slots.id AND pp.status = 'paid'), 0)),
                 checkin_handover_batch = ?,
                 checkin_handover_by = ?,
                 checkin_received_status = 'pending',

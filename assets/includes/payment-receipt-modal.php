@@ -47,6 +47,9 @@ try {
     $paidStmt->execute([$b['id']]);
     $paidRow = $paidStmt->fetch(PDO::FETCH_ASSOC);
     $totalPaidSoFar = (float)($paidRow['total_paid'] ?? 0);
+    $onlineStmt = $conn->prepare("SELECT COALESCE(SUM(amount), 0) FROM payhere_payments WHERE booking_id = ? AND status = 'paid'");
+    $onlineStmt->execute([$b['id']]);
+    $totalPaidSoFar += (float)$onlineStmt->fetchColumn();
 } catch (PDOException $e) {
     $lastReceipt = null;
     $totalPaidSoFar = 0;
