@@ -127,6 +127,14 @@
             </a>
         </li>
 
+        <?php if (in_array($role, ['gm', 'senior-management', 'admin'], true)): ?>
+            <li class="nav-item">
+                <a href="./reports.php" class="nav-link text-white <?= $currentPage === 'reports.php' ? 'active' : '' ?>" aria-current="page">
+                    <i class="bi bi-file-earmark-bar-graph me-2"></i> Reports
+                </a>
+            </li>
+        <?php endif; ?>
+
         <?php if ($role === 'admin'): ?>
             <li class="nav-item">
                 <a href="./users.php" class="nav-link text-white <?= $currentPage === 'users.php' ? 'active' : '' ?>">
